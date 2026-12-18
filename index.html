@@ -1,0 +1,1579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KisanPulse v2 – KCC Lending Prototype</title>
+  <!-- Styles bundled (Tailwind CSS v3, MIT licence) so the page works offline -->
+  <style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:Inter,Noto Sans Devanagari,Noto Sans Tamil,system-ui,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-x-0{left:0;right:0}.bottom-0{bottom:0}.bottom-20{bottom:5rem}.bottom-4{bottom:1rem}.left-1{left:.25rem}.left-1\/2{left:50%}.left-3{left:.75rem}.left-4{left:1rem}.right-4{right:1rem}.top-0{top:0}.top-1{top:.25rem}.top-1\/2{top:50%}.top-3{top:.75rem}.z-10{z-index:10}.z-20{z-index:20}.z-30{z-index:30}.z-40{z-index:40}.mx-auto{margin-left:auto;margin-right:auto}.mb-0{margin-bottom:0}.mb-0\.5{margin-bottom:.125rem}.mb-1{margin-bottom:.25rem}.mb-2{margin-bottom:.5rem}.mb-3{margin-bottom:.75rem}.ml-1{margin-left:.25rem}.mt-0{margin-top:0}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-1\.5{margin-top:.375rem}.mt-2{margin-top:.5rem}.mt-2\.5{margin-top:.625rem}.mt-3{margin-top:.75rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.hidden{display:none}.h-0{height:0}.h-0\.5{height:.125rem}.h-1{height:.25rem}.h-1\.5{height:.375rem}.h-12{height:3rem}.h-14{height:3.5rem}.h-2{height:.5rem}.h-2\.5{height:.625rem}.h-24{height:6rem}.h-28{height:7rem}.h-3{height:.75rem}.h-3\.5{height:.875rem}.h-36{height:9rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-7{height:1.75rem}.h-8{height:2rem}.h-\[720px\]{height:720px}.h-full{height:100%}.max-h-48{max-height:12rem}.max-h-\[86vh\]{max-height:86vh}.min-h-screen{min-height:100vh}.w-0{width:0}.w-0\.5{width:.125rem}.w-1{width:.25rem}.w-1\.5{width:.375rem}.w-12{width:3rem}.w-2{width:.5rem}.w-2\.5{width:.625rem}.w-20{width:5rem}.w-24{width:6rem}.w-3{width:.75rem}.w-3\.5{width:.875rem}.w-4{width:1rem}.w-40{width:10rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-8{width:2rem}.w-fit{width:-moz-fit-content;width:fit-content}.w-full{width:100%}.min-w-0{min-width:0}.max-w-\[370px\]{max-width:370px}.flex-1{flex:1 1 0%}.flex-shrink{flex-shrink:1}.shrink-0{flex-shrink:0}.-translate-x-1{--tw-translate-x:-0.25rem}.-translate-x-1,.-translate-x-1\/2{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-x-1\/2{--tw-translate-x:-50%}.-translate-y-1{--tw-translate-y:-0.25rem}.-translate-y-1,.-translate-y-1\/2{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-y-1\/2{--tw-translate-y:-50%}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes ping{75%,to{transform:scale(2);opacity:0}}.animate-ping{animation:ping 1s cubic-bezier(0,0,.2,1) infinite}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(.4,0,.6,1) infinite}.cursor-default{cursor:default}.cursor-pointer{cursor:pointer}.list-disc{list-style-type:disc}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-0{gap:0}.gap-0\.5{gap:.125rem}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-\[2px\]{gap:2px}.space-y-0>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0px*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0px*var(--tw-space-y-reverse))}.space-y-0\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.125rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.125rem*var(--tw-space-y-reverse))}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem*var(--tw-space-y-reverse))}.space-y-1\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.375rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.375rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-3\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.875rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.875rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.divide-y>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px*(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px*var(--tw-divide-y-reverse))}.divide-slate-100>:not([hidden])~:not([hidden]){--tw-divide-opacity:1;border-color:rgb(241 245 249/var(--tw-divide-opacity,1))}.overflow-hidden{overflow:hidden}.overflow-visible{overflow:visible}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.overflow-x-hidden{overflow-x:hidden}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-\[2\.5rem\]{border-radius:2.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-md{border-radius:.375rem}.rounded-sm{border-radius:.125rem}.rounded-xl{border-radius:.75rem}.rounded-b-xl{border-bottom-right-radius:.75rem;border-bottom-left-radius:.75rem}.rounded-l{border-top-left-radius:.25rem;border-bottom-left-radius:.25rem}.rounded-r{border-bottom-right-radius:.25rem}.rounded-r,.rounded-t{border-top-right-radius:.25rem}.rounded-t{border-top-left-radius:.25rem}.border{border-width:1px}.border-2{border-width:2px}.border-4{border-width:4px}.border-b{border-bottom-width:1px}.border-r{border-right-width:1px}.border-t{border-top-width:1px}.border-solid{border-style:solid}.border-dashed{border-style:dashed}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138/var(--tw-border-opacity,1))}.border-amber-300{--tw-border-opacity:1;border-color:rgb(252 211 77/var(--tw-border-opacity,1))}.border-amber-500{--tw-border-opacity:1;border-color:rgb(245 158 11/var(--tw-border-opacity,1))}.border-amber-500\/35{border-color:rgba(245,158,11,.35)}.border-amber-500\/40{border-color:rgba(245,158,11,.4)}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208/var(--tw-border-opacity,1))}.border-emerald-300{--tw-border-opacity:1;border-color:rgb(110 231 183/var(--tw-border-opacity,1))}.border-emerald-400{--tw-border-opacity:1;border-color:rgb(52 211 153/var(--tw-border-opacity,1))}.border-emerald-500{--tw-border-opacity:1;border-color:rgb(16 185 129/var(--tw-border-opacity,1))}.border-emerald-500\/30{border-color:rgba(16,185,129,.3)}.border-emerald-500\/40{border-color:rgba(16,185,129,.4)}.border-emerald-600{--tw-border-opacity:1;border-color:rgb(5 150 105/var(--tw-border-opacity,1))}.border-rose-200{--tw-border-opacity:1;border-color:rgb(254 205 211/var(--tw-border-opacity,1))}.border-rose-300{--tw-border-opacity:1;border-color:rgb(253 164 175/var(--tw-border-opacity,1))}.border-rose-500{--tw-border-opacity:1;border-color:rgb(244 63 94/var(--tw-border-opacity,1))}.border-rose-500\/35{border-color:rgba(244,63,94,.35)}.border-rose-500\/40{border-color:rgba(244,63,94,.4)}.border-sky-200{--tw-border-opacity:1;border-color:rgb(186 230 253/var(--tw-border-opacity,1))}.border-sky-300{--tw-border-opacity:1;border-color:rgb(125 211 252/var(--tw-border-opacity,1))}.border-sky-500{--tw-border-opacity:1;border-color:rgb(14 165 233/var(--tw-border-opacity,1))}.border-sky-500\/40{border-color:rgba(14,165,233,.4)}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249/var(--tw-border-opacity,1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240/var(--tw-border-opacity,1))}.border-slate-700{--tw-border-opacity:1;border-color:rgb(51 65 85/var(--tw-border-opacity,1))}.border-slate-700\/70{border-color:rgba(51,65,85,.7)}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59/var(--tw-border-opacity,1))}.border-slate-800\/60{border-color:rgba(30,41,59,.6)}.border-slate-800\/70{border-color:rgba(30,41,59,.7)}.border-slate-800\/80{border-color:rgba(30,41,59,.8)}.bg-\[\#f6faf7\]{--tw-bg-opacity:1;background-color:rgb(246 250 247/var(--tw-bg-opacity,1))}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199/var(--tw-bg-opacity,1))}.bg-amber-300{--tw-bg-opacity:1;background-color:rgb(252 211 77/var(--tw-bg-opacity,1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36/var(--tw-bg-opacity,1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235/var(--tw-bg-opacity,1))}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11/var(--tw-bg-opacity,1))}.bg-amber-500\/10{background-color:rgba(245,158,11,.1)}.bg-amber-500\/15{background-color:rgba(245,158,11,.15)}.bg-amber-500\/20{background-color:rgba(245,158,11,.2)}.bg-emerald-100{--tw-bg-opacity:1;background-color:rgb(209 250 229/var(--tw-bg-opacity,1))}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153/var(--tw-bg-opacity,1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245/var(--tw-bg-opacity,1))}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129/var(--tw-bg-opacity,1))}.bg-emerald-500\/15{background-color:rgba(16,185,129,.15)}.bg-emerald-500\/20{background-color:rgba(16,185,129,.2)}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105/var(--tw-bg-opacity,1))}.bg-emerald-700{--tw-bg-opacity:1;background-color:rgb(4 120 87/var(--tw-bg-opacity,1))}.bg-orange-500{--tw-bg-opacity:1;background-color:rgb(249 115 22/var(--tw-bg-opacity,1))}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242/var(--tw-bg-opacity,1))}.bg-rose-500{--tw-bg-opacity:1;background-color:rgb(244 63 94/var(--tw-bg-opacity,1))}.bg-rose-500\/15{background-color:rgba(244,63,94,.15)}.bg-rose-500\/20{background-color:rgba(244,63,94,.2)}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72/var(--tw-bg-opacity,1))}.bg-sky-50{--tw-bg-opacity:1;background-color:rgb(240 249 255/var(--tw-bg-opacity,1))}.bg-sky-500{--tw-bg-opacity:1;background-color:rgb(14 165 233/var(--tw-bg-opacity,1))}.bg-sky-500\/10{background-color:rgba(14,165,233,.1)}.bg-sky-500\/20{background-color:rgba(14,165,233,.2)}.bg-sky-700{--tw-bg-opacity:1;background-color:rgb(3 105 161/var(--tw-bg-opacity,1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240/var(--tw-bg-opacity,1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.bg-slate-700{--tw-bg-opacity:1;background-color:rgb(51 65 85/var(--tw-bg-opacity,1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.bg-slate-800\/90{background-color:rgba(30,41,59,.9)}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1))}.bg-slate-900\/90{background-color:rgba(15,23,42,.9)}.bg-slate-900\/95{background-color:rgba(15,23,42,.95)}.bg-slate-950{--tw-bg-opacity:1;background-color:rgb(2 6 23/var(--tw-bg-opacity,1))}.bg-slate-950\/60{background-color:rgba(2,6,23,.6)}.bg-slate-950\/70{background-color:rgba(2,6,23,.7)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-white\/15{background-color:hsla(0,0%,100%,.15)}.bg-white\/30{background-color:hsla(0,0%,100%,.3)}.bg-gradient-to-b{background-image:linear-gradient(to bottom,var(--tw-gradient-stops))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right,var(--tw-gradient-stops))}.from-emerald-400{--tw-gradient-from:#34d399 var(--tw-gradient-from-position);--tw-gradient-to:rgba(52,211,153,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-emerald-600{--tw-gradient-from:#059669 var(--tw-gradient-from-position);--tw-gradient-to:rgba(5,150,105,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-slate-800{--tw-gradient-from:#1e293b var(--tw-gradient-from-position);--tw-gradient-to:rgba(30,41,59,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-slate-900{--tw-gradient-from:#0f172a var(--tw-gradient-from-position);--tw-gradient-to:rgba(15,23,42,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.via-slate-900{--tw-gradient-to:rgba(15,23,42,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),#0f172a var(--tw-gradient-via-position),var(--tw-gradient-to)}.to-emerald-900{--tw-gradient-to:#064e3b var(--tw-gradient-to-position)}.to-emerald-950{--tw-gradient-to:#022c22 var(--tw-gradient-to-position)}.to-emerald-950\/30{--tw-gradient-to:rgba(2,44,34,.3) var(--tw-gradient-to-position)}.to-teal-600{--tw-gradient-to:#0d9488 var(--tw-gradient-to-position)}.to-teal-700{--tw-gradient-to:#0f766e var(--tw-gradient-to-position)}.p-0{padding:0}.p-0\.5{padding:.125rem}.p-1{padding:.25rem}.p-2{padding:.5rem}.p-2\.5{padding:.625rem}.p-3{padding:.75rem}.p-4{padding:1rem}.px-0{padding-left:0;padding-right:0}.px-0\.5{padding-left:.125rem;padding-right:.125rem}.px-1{padding-left:.25rem;padding-right:.25rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0{padding-top:0;padding-bottom:0}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.pb-1{padding-bottom:.25rem}.pb-20{padding-bottom:5rem}.pb-3{padding-bottom:.75rem}.pl-4{padding-left:1rem}.pl-7{padding-left:1.75rem}.pr-1{padding-right:.25rem}.pt-1{padding-top:.25rem}.pt-1\.5{padding-top:.375rem}.pt-2{padding-top:.5rem}.pt-4{padding-top:1rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.font-sans{font-family:Inter,Noto Sans Devanagari,Noto Sans Tamil,system-ui,sans-serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[12px\]{font-size:12px}.text-\[8px\]{font-size:8px}.text-\[9px\]{font-size:9px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-none{line-height:1}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-\[0\.4em\]{letter-spacing:.4em}.tracking-tight{letter-spacing:-.025em}.text-amber-200{--tw-text-opacity:1;color:rgb(253 230 138/var(--tw-text-opacity,1))}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77/var(--tw-text-opacity,1))}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9/var(--tw-text-opacity,1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14/var(--tw-text-opacity,1))}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15/var(--tw-text-opacity,1))}.text-amber-950{--tw-text-opacity:1;color:rgb(69 26 3/var(--tw-text-opacity,1))}.text-emerald-100{--tw-text-opacity:1;color:rgb(209 250 229/var(--tw-text-opacity,1))}.text-emerald-100\/80{color:rgba(209,250,229,.8)}.text-emerald-100\/90{color:rgba(209,250,229,.9)}.text-emerald-200{--tw-text-opacity:1;color:rgb(167 243 208/var(--tw-text-opacity,1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183/var(--tw-text-opacity,1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153/var(--tw-text-opacity,1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87/var(--tw-text-opacity,1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70/var(--tw-text-opacity,1))}.text-emerald-900{--tw-text-opacity:1;color:rgb(6 78 59/var(--tw-text-opacity,1))}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175/var(--tw-text-opacity,1))}.text-rose-400{--tw-text-opacity:1;color:rgb(251 113 133/var(--tw-text-opacity,1))}.text-rose-600{--tw-text-opacity:1;color:rgb(225 29 72/var(--tw-text-opacity,1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60/var(--tw-text-opacity,1))}.text-rose-800{--tw-text-opacity:1;color:rgb(159 18 57/var(--tw-text-opacity,1))}.text-rose-900{--tw-text-opacity:1;color:rgb(136 19 55/var(--tw-text-opacity,1))}.text-rose-950{--tw-text-opacity:1;color:rgb(76 5 25/var(--tw-text-opacity,1))}.text-sky-200{--tw-text-opacity:1;color:rgb(186 230 253/var(--tw-text-opacity,1))}.text-sky-300{--tw-text-opacity:1;color:rgb(125 211 252/var(--tw-text-opacity,1))}.text-sky-400{--tw-text-opacity:1;color:rgb(56 189 248/var(--tw-text-opacity,1))}.text-sky-700{--tw-text-opacity:1;color:rgb(3 105 161/var(--tw-text-opacity,1))}.text-sky-800{--tw-text-opacity:1;color:rgb(7 89 133/var(--tw-text-opacity,1))}.text-sky-900{--tw-text-opacity:1;color:rgb(12 74 110/var(--tw-text-opacity,1))}.text-sky-950{--tw-text-opacity:1;color:rgb(8 47 73/var(--tw-text-opacity,1))}.text-slate-100{--tw-text-opacity:1;color:rgb(241 245 249/var(--tw-text-opacity,1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240/var(--tw-text-opacity,1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225/var(--tw-text-opacity,1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105/var(--tw-text-opacity,1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85/var(--tw-text-opacity,1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.text-white\/90{color:hsla(0,0%,100%,.9)}.accent-emerald-600{accent-color:#059669}.opacity-40{opacity:.4}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color)}.shadow-lg,.shadow-md{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color),0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.outline{outline-style:solid}.ring-2{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.ring-sky-400{--tw-ring-opacity:1;--tw-ring-color:rgb(56 189 248/var(--tw-ring-opacity,1))}.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-500{transition-duration:.5s}.ease-in-out{transition-timing-function:cubic-bezier(.4,0,.2,1)}.hover\:scale-105:hover{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:bg-amber-500\/15:hover{background-color:rgba(245,158,11,.15)}.hover\:bg-emerald-100:hover{--tw-bg-opacity:1;background-color:rgb(209 250 229/var(--tw-bg-opacity,1))}.hover\:bg-emerald-200:hover{--tw-bg-opacity:1;background-color:rgb(167 243 208/var(--tw-bg-opacity,1))}.hover\:bg-emerald-500\/15:hover{background-color:rgba(16,185,129,.15)}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87/var(--tw-bg-opacity,1))}.hover\:bg-rose-500\/15:hover{background-color:rgba(244,63,94,.15)}.hover\:bg-sky-100:hover{--tw-bg-opacity:1;background-color:rgb(224 242 254/var(--tw-bg-opacity,1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240/var(--tw-bg-opacity,1))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.hover\:bg-white\/25:hover{background-color:hsla(0,0%,100%,.25)}.hover\:text-slate-300:hover{--tw-text-opacity:1;color:rgb(203 213 225/var(--tw-text-opacity,1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.disabled\:opacity-40:disabled{opacity:.4}@media (min-width:640px){.sm\:inline-flex{display:inline-flex}.sm\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.sm\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.sm\:grid-cols-5{grid-template-columns:repeat(5,minmax(0,1fr))}.sm\:gap-3{gap:.75rem}.sm\:p-6{padding:1.5rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width:768px){.md\:flex{display:flex}.md\:hidden{display:none}.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}@media (min-width:1024px){.lg\:col-span-12{grid-column:span 12/span 12}.lg\:col-span-5{grid-column:span 5/span 5}.lg\:col-span-7{grid-column:span 7/span 7}.lg\:h-\[calc\(100vh-3\.5rem\)\]{height:calc(100vh - 3.5rem)}.lg\:min-h-0{min-height:0}.lg\:flex-none{flex:none}.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.lg\:grid-rows-1{grid-template-rows:repeat(1,minmax(0,1fr))}.lg\:overflow-hidden{overflow:hidden}.lg\:overflow-y-auto{overflow-y:auto}}@media (min-width:1280px){.xl\:col-span-4{grid-column:span 4/span 4}.xl\:col-span-5{grid-column:span 5/span 5}.xl\:col-span-7{grid-column:span 7/span 7}.xl\:col-span-8{grid-column:span 8/span 8}.xl\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}}@media (min-width:1536px){.\32xl\:grid-cols-6{grid-template-columns:repeat(6,minmax(0,1fr))}}</style>
+  <style>
+    ::-webkit-scrollbar { width: 5px; height: 5px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(148,163,184,0.35); border-radius: 999px; }
+    .phone-frame { box-shadow: 0 25px 50px -12px rgba(0,0,0,0.45), 0 0 0 10px #1e293b, 0 0 0 12px #334155; }
+    @keyframes pulse-ring { 0% { transform: scale(0.92); opacity: 0.8; } 70%,100% { transform: scale(1.25); opacity: 0; } }
+    .pulse-ring::before { content: ''; position: absolute; inset: -4px; border-radius: 9999px; border: 2px solid currentColor; animation: pulse-ring 1.6s cubic-bezier(0.215,0.61,0.355,1) infinite; }
+    input[type="range"].kisan-slider { -webkit-appearance: none; appearance: none; height: 6px; border-radius: 999px; background: #d1fae5; outline: none; }
+    input[type="range"].kisan-slider::-webkit-slider-thumb { -webkit-appearance: none; width: 20px; height: 20px; border-radius: 50%; background: #059669; border: 3px solid #fff; box-shadow: 0 2px 6px rgba(5,150,105,0.4); cursor: pointer; }
+    input[type="range"].kisan-slider::-moz-range-thumb { width: 20px; height: 20px; border-radius: 50%; background: #059669; border: 3px solid #fff; cursor: pointer; }
+    .step-fade { animation: fadeSlide 0.25s ease-out; }
+    @keyframes fadeSlide { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes waveBar { 0%,100% { height: 4px; } 50% { height: 14px; } }
+    .wave-bar { animation: waveBar 0.7s ease-in-out infinite; }
+    .wave-bar:nth-child(2) { animation-delay: 0.15s; } .wave-bar:nth-child(3) { animation-delay: 0.3s; }
+    .btn-primary { width: 100%; padding: 0.75rem; border-radius: 1rem; background: #059669; color: #fff; font-weight: 700; font-size: 0.875rem; box-shadow: 0 4px 10px rgba(5,150,105,0.2); transition: all .15s; }
+    .btn-primary:hover:not(:disabled) { background: #047857; }
+    .btn-primary:disabled { opacity: 0.4; cursor: not-allowed; }
+    .card { background: #fff; border-radius: 1rem; padding: 0.75rem; border: 1px solid rgba(226,232,240,0.8); box-shadow: 0 1px 2px rgba(0,0,0,0.04); }
+    .lbl { font-size: 10px; font-weight: 700; color: #64748b; text-transform: uppercase; letter-spacing: 0.05em; }
+    .inp { margin-top: 2px; width: 100%; padding: 0.5rem 0.75rem; border-radius: 0.75rem; background: #f8fafc; border: 1px solid #e2e8f0; font-size: 0.8rem; font-weight: 600; color: #1e293b; }
+    .inp:focus { outline: none; border-color: #10b981; box-shadow: 0 0 0 3px rgba(16,185,129,0.2); }
+    .seg { padding: 0.4rem 0.25rem; border-radius: 0.75rem; font-size: 11px; font-weight: 700; border: 1px solid #e2e8f0; background: #f8fafc; color: #334155; transition: all .15s; }
+    .seg.on { border: 2px solid #10b981; background: #ecfdf5; color: #065f46; }
+    .pcard { background: rgba(15,23,42,0.9); border: 1px solid #1e293b; border-radius: 1rem; padding: 1rem; }
+    .ptitle { font-size: 11px; font-weight: 600; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.05em; }
+    .pbtn { padding: 0.5rem 0.75rem; border-radius: 0.75rem; font-weight: 700; font-size: 12px; border: 1px solid #334155; background: rgba(2,6,23,0.6); transition: all .15s; }
+    .pbtn:disabled { opacity: 0.35; cursor: not-allowed; }
+    .chip { padding: 0.25rem 0.6rem; border-radius: 0.5rem; font-size: 11px; border: 1px solid; }
+    .chip-ok { background: rgba(16,185,129,0.15); color: #6ee7b7; border-color: rgba(16,185,129,0.3); font-weight: 600; }
+    .chip-warn { background: rgba(245,158,11,0.15); color: #fcd34d; border-color: rgba(245,158,11,0.35); font-weight: 600; }
+    .chip-bad { background: rgba(244,63,94,0.15); color: #fda4af; border-color: rgba(244,63,94,0.35); font-weight: 600; }
+    .chip-off { background: #1e293b; color: #94a3b8; border-color: #334155; }
+    .kfs-row { display: flex; justify-content: space-between; gap: 0.75rem; padding: 0.45rem 0.75rem; font-size: 11px; }
+    .kfs-row span:first-child { color: #64748b; font-weight: 500; flex-shrink: 0; max-width: 45%; }
+    .kfs-row span:last-child { color: #0f172a; font-weight: 700; text-align: right; }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans min-h-screen flex flex-col overflow-x-hidden">
+
+  <!-- Top Bar -->
+  <header class="h-14 border-b border-slate-800/80 bg-slate-900/90 backdrop-blur sticky top-0 z-40 px-4 flex items-center justify-between gap-3">
+    <div class="flex items-center gap-2.5 min-w-0">
+      <div class="w-8 h-8 rounded-xl bg-gradient-to-br from-emerald-400 to-teal-600 flex items-center justify-center shrink-0">
+        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21V11m0 0c0-4 3-7 7-7 0 4-3 7-7 7zm0 0c0-3.5-2.5-6-6-6 0 3.5 2.5 6 6 6z"/></svg>
+      </div>
+      <span class="font-bold tracking-tight text-white text-sm sm:text-base">KisanPulse</span>
+      <span class="hidden sm:inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-medium bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> KCC Prototype v2
+      </span>
+    </div>
+    <div class="flex items-center gap-2 sm:gap-3">
+      <div class="flex items-center bg-slate-800/90 rounded-lg p-0.5 border border-slate-700/70">
+        <button onclick="setLang('en')" id="lang-btn-en" class="px-2.5 py-1 text-xs font-semibold rounded-md">EN</button>
+        <button onclick="setLang('hi')" id="lang-btn-hi" class="px-2.5 py-1 text-xs font-semibold rounded-md">हिंदी</button>
+        <button onclick="setLang('ta')" id="lang-btn-ta" class="px-2.5 py-1 text-xs font-semibold rounded-md">தமிழ்</button>
+      </div>
+      <div class="hidden md:flex items-center bg-slate-800/90 rounded-lg p-0.5 border border-slate-700/70">
+        <button onclick="setView('split')" id="view-btn-split" class="px-2.5 py-1 text-xs font-medium rounded-md">Split View</button>
+        <button onclick="setView('farmer')" id="view-btn-farmer" class="px-2.5 py-1 text-xs font-medium rounded-md">Farmer App</button>
+        <button onclick="setView('backend')" id="view-btn-backend" class="px-2.5 py-1 text-xs font-medium rounded-md">Bank Portal</button>
+      </div>
+      <div class="flex md:hidden items-center bg-slate-800/90 rounded-lg p-0.5 border border-slate-700/70">
+        <button onclick="setView('farmer')" id="mview-btn-farmer" class="px-2.5 py-1 text-xs font-medium rounded-md">App</button>
+        <button onclick="setView('backend')" id="mview-btn-backend" class="px-2.5 py-1 text-xs font-medium rounded-md">Portal</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 lg:flex-none grid grid-cols-1 lg:grid-cols-12 lg:grid-rows-1 lg:h-[calc(100vh-3.5rem)] lg:overflow-hidden">
+
+    <!-- ================= FARMER APP ================= -->
+    <section id="farmer-panel" class="lg:col-span-5 xl:col-span-4 lg:min-h-0 lg:overflow-y-auto bg-gradient-to-b from-slate-900 via-slate-900 to-emerald-950/30 border-r border-slate-800/80 flex flex-col items-center justify-center p-4 sm:p-6">
+      <div class="phone-frame w-full max-w-[370px] h-[720px] max-h-[86vh] bg-[#f6faf7] rounded-[2.5rem] flex flex-col overflow-hidden relative text-slate-800">
+
+        <div class="h-7 bg-emerald-700 text-white/90 px-5 flex items-center justify-between text-[11px] font-semibold shrink-0 relative">
+          <span id="clock">--:--</span>
+          <div class="w-20 h-4 bg-slate-900 rounded-b-xl absolute left-1/2 -translate-x-1/2 top-0"></div>
+          <span id="draft-indicator" class="text-[10px]">● 4G · draft saved</span>
+        </div>
+
+        <div class="bg-emerald-700 text-white px-4 pb-3 pt-1 shrink-0">
+          <div class="flex items-center justify-between">
+            <div>
+              <div class="text-sm font-bold leading-tight">KisanPulse <span class="font-medium text-emerald-200 text-[10px]">KCC</span></div>
+              <div class="text-[9px] text-emerald-100/90">Lender: Kaveri Gramin Bank (fictional demo)</div>
+              <div id="step-subtitle" class="text-[10px] text-emerald-100 font-semibold">Step 1 of 8</div>
+            </div>
+            <button onclick="speakCurrentScreen()" class="flex items-center gap-1 px-2.5 py-1 rounded-full bg-white/15 hover:bg-white/25 text-[11px] font-medium">
+              <svg id="speaker-icon" class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5L6 9H2v6h4l5 4V5zM15.54 8.46a5 5 0 010 7.07M19.07 4.93a10 10 0 010 14.14"/></svg>
+              <span id="speaker-waves" class="hidden items-end gap-0.5 h-3.5"><span class="w-0.5 bg-white rounded-full wave-bar"></span><span class="w-0.5 bg-white rounded-full wave-bar"></span><span class="w-0.5 bg-white rounded-full wave-bar"></span></span>
+              <span data-i18n="listen">Listen</span>
+            </button>
+          </div>
+          <div id="agent-banner" class="hidden mt-2 text-[10px] font-semibold bg-amber-300 text-amber-950 rounded-lg px-2 py-1">🤝 Assisted by Bank Mitra · Agent ID BC-TN-0412</div>
+          <div id="step-dots" class="flex items-center gap-1 mt-2.5 px-0.5"></div>
+        </div>
+
+        <div id="phone-body" class="flex-1 overflow-y-auto p-4 pb-20 space-y-3.5">
+
+          <!-- STEP 1 -->
+          <div id="step-1" class="step-screen step-fade space-y-3.5">
+            <div class="bg-gradient-to-br from-emerald-600 to-teal-700 rounded-2xl p-4 text-white shadow-md">
+              <div class="text-xs font-medium text-emerald-100" data-i18n="namaste">Namaste, Kisan!</div>
+              <h2 class="text-xl font-extrabold mt-0.5 leading-snug" data-i18n="heroTitle">Kisan Credit Card in minutes</h2>
+              <div class="text-[12px] font-semibold mt-1" data-i18n="heroRate">7% p.a. · only 4% if you repay on time</div>
+              <div class="mt-2 flex flex-wrap gap-1.5">
+                <span class="bg-white/15 px-2 py-0.5 rounded-full text-[10px] font-semibold">🔓 <span data-i18n="heroBadge">No collateral up to ₹2 lakh</span></span>
+                <span class="bg-white/15 px-2 py-0.5 rounded-full text-[10px] font-semibold">🛡️ PMFBY</span>
+              </div>
+              <div class="text-[9px] text-emerald-100/80 mt-2">4% = 7% minus 3% prompt-repayment incentive under the Govt. interest subvention scheme, on loans up to ₹3 lakh.</div>
+            </div>
+
+            <div class="card">
+              <div class="lbl mb-2" data-i18n="selectLang">Language</div>
+              <div class="grid grid-cols-3 gap-2">
+                <button onclick="setLang('en')" class="app-lang seg">English</button>
+                <button onclick="setLang('hi')" class="app-lang seg">हिंदी</button>
+                <button onclick="setLang('ta')" class="app-lang seg">தமிழ்</button>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="lbl mb-2" data-i18n="whoFills">Who is filling this form?</div>
+              <div class="grid grid-cols-2 gap-2">
+                <button onclick="setChannel('self')" id="ch-self" class="seg">📱 <span data-i18n="self">Myself</span></button>
+                <button onclick="setChannel('bc')" id="ch-bc" class="seg">🤝 <span data-i18n="assisted">With Bank Mitra</span></button>
+              </div>
+            </div>
+
+            <div>
+              <div class="lbl mb-2 px-1" data-i18n="quickNeed">What do you need money for?</div>
+              <div class="grid grid-cols-2 gap-2">
+                <button onclick="selectNeed('inputs')" id="need-inputs" class="need-btn seg text-left flex items-center gap-2 py-2.5 px-2.5"><span class="text-lg">🌱</span><span data-i18n="needInputs">Seeds & fertiliser</span></button>
+                <button onclick="selectNeed('labour')" id="need-labour" class="need-btn seg text-left flex items-center gap-2 py-2.5 px-2.5"><span class="text-lg">👷</span><span data-i18n="needLabour">Labour wages</span></button>
+                <button onclick="selectNeed('machine')" id="need-machine" class="need-btn seg text-left flex items-center gap-2 py-2.5 px-2.5"><span class="text-lg">🚜</span><span data-i18n="needMachine">Machine hire</span></button>
+                <button onclick="selectNeed('other')" id="need-other" class="need-btn seg text-left flex items-center gap-2 py-2.5 px-2.5"><span class="text-lg">🧺</span><span data-i18n="needOther">Other crop costs</span></button>
+              </div>
+            </div>
+            <button onclick="goToStep(2)" class="btn-primary" data-i18n="applyBtn">Apply for KCC</button>
+          </div>
+
+          <!-- STEP 2 -->
+          <div id="step-2" class="step-screen hidden step-fade space-y-3">
+            <h3 class="text-base font-extrabold text-slate-800" data-i18n="s2Title">You & your land</h3>
+            <div class="card space-y-2">
+              <div><label class="lbl" data-i18n="lblName">Farmer name</label><input id="input-name" class="inp" value="Murugan K" oninput="render()" /></div>
+              <div class="grid grid-cols-2 gap-2">
+                <div><label class="lbl" data-i18n="lblMobile">Mobile</label><input id="input-mobile" class="inp" value="+91 98401 42819" oninput="render()" /></div>
+                <div><label class="lbl">Farmer ID</label><input id="input-fid" class="inp" placeholder="AgriStack (optional)" oninput="render()" /></div>
+              </div>
+            </div>
+
+            <div class="card space-y-2">
+              <div class="flex items-center justify-between">
+                <div class="text-xs font-bold text-slate-800" data-i18n="aadhaarTitle">Aadhaar e-KYC</div>
+                <span id="ekyc-status" class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-50 text-amber-700 border border-amber-200">Pending</span>
+              </div>
+              <div class="text-[11px] font-mono text-slate-500">Aadhaar: XXXX XXXX 8823 <span class="font-sans">(only masked number stored)</span></div>
+              <label class="flex items-start gap-2 text-[11px] text-slate-600">
+                <input id="ekyc-consent" type="checkbox" class="mt-0.5 w-4 h-4 accent-emerald-600" onchange="state.ekycConsent=this.checked; render()" />
+                <span data-i18n="aadhaarConsent">I agree to share my Aadhaar with the bank for e-KYC</span>
+              </label>
+              <button id="btn-send-otp" onclick="sendAadhaarOtp()" class="w-full py-2 rounded-xl bg-slate-900 text-white text-xs font-bold disabled:opacity-40" data-i18n="sendOtp">Send OTP</button>
+              <div id="otp-box" class="hidden space-y-2">
+                <div class="text-[11px] text-sky-800 bg-sky-50 border border-sky-200 rounded-lg px-2 py-1.5">📩 OTP sent to Aadhaar-linked mobile +91 98401 •••19. <b>Demo: type any 6 digits, e.g. 123456</b></div>
+                <input id="input-otp" maxlength="6" inputmode="numeric" placeholder="Enter 6-digit OTP" class="inp tracking-[0.4em] text-center text-base" oninput="this.value=this.value.replace(/\D/g,''); if(this.value.length===6) verifyAadhaarOtp()" onkeydown="if(event.key==='Enter') verifyAadhaarOtp()" />
+                <button onclick="verifyAadhaarOtp()" class="w-full py-2 rounded-xl bg-emerald-600 text-white text-xs font-bold" data-i18n="verify">Verify</button>
+              </div>
+              <div id="otp-err" class="hidden text-[10px] text-rose-600 font-semibold">Enter a 6-digit OTP.</div>
+            </div>
+
+            <div class="card space-y-2.5">
+              <div class="text-xs font-bold text-slate-800" data-i18n="landTitle">Land details</div>
+              <div class="grid grid-cols-3 gap-1.5">
+                <button onclick="setTenure('owner')" id="ten-owner" class="seg" data-i18n="owner">Owner</button>
+                <button onclick="setTenure('tenant')" id="ten-tenant" class="seg" data-i18n="tenant">Tenant</button>
+                <button onclick="setTenure('share')" id="ten-share" class="seg" data-i18n="sharecropper">Sharecropper</button>
+              </div>
+
+              <div id="owner-section" class="space-y-2">
+                <div class="grid grid-cols-2 gap-2 text-[11px]">
+                  <div><div class="lbl">District</div><div class="font-semibold">Kancheepuram</div></div>
+                  <div><div class="lbl">Taluk / Village</div><div class="font-semibold">Walajabad</div></div>
+                </div>
+                <div>
+                  <label class="lbl" data-i18n="lblSurvey">Survey number</label>
+                  <select id="input-survey" class="inp" onchange="state.surveyKey=this.value; state.landFetched=false; resetChecksForLand(); render()">
+                    <option value="142/3">142/3</option>
+                    <option value="142/4B" selected>142/4B</option>
+                    <option value="210/1">210/1</option>
+                  </select>
+                </div>
+                <button onclick="fetchLand()" class="w-full py-2 rounded-xl bg-emerald-100 hover:bg-emerald-200 text-emerald-800 text-xs font-bold" data-i18n="fetchLand">Fetch Patta / Chitta</button>
+                <div id="land-result" class="hidden rounded-xl bg-slate-50 border border-slate-200 p-2.5 text-[11px] space-y-1"></div>
+              </div>
+
+              <div id="tenant-section" class="hidden space-y-2">
+                <div><label class="lbl" data-i18n="lblCultArea">Area you cultivate (acres)</label>
+                  <input id="input-tenant-acres" type="number" min="0.1" step="0.1" value="1.5" class="inp" oninput="render()" /></div>
+                <label class="flex items-start gap-2 text-[11px] text-slate-600"><input id="lease-doc" type="checkbox" class="mt-0.5 w-4 h-4 accent-emerald-600" onchange="state.leaseDoc=this.checked; render()" /><span data-i18n="leaseDoc">Lease agreement / Loan Eligibility Card uploaded</span></label>
+                <label class="flex items-start gap-2 text-[11px] text-slate-600"><input id="jlg" type="checkbox" class="mt-0.5 w-4 h-4 accent-emerald-600" onchange="state.jlg=this.checked; render()" /><span data-i18n="jlg">I am in a Joint Liability Group</span></label>
+                <div class="text-[10px] text-slate-500">Tenant and sharecropper applications go to the branch for lease/JLG verification.</div>
+              </div>
+              <div id="category-chip" class="text-[11px] font-bold"></div>
+            </div>
+            <button id="btn-s2" onclick="goToStep(3)" class="btn-primary" data-i18n="continue">Continue</button>
+            <div id="s2-hint" class="text-[10px] text-center text-slate-500"></div>
+          </div>
+
+          <!-- STEP 3 -->
+          <div id="step-3" class="step-screen hidden step-fade space-y-3">
+            <div class="flex items-center justify-between">
+              <h3 class="text-base font-extrabold text-slate-800" data-i18n="s3Title">Crop & KCC limit</h3>
+              <button onclick="triggerVoiceFill()" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 text-[11px] font-bold">🎙️ <span data-i18n="voiceFill">Voice fill</span></button>
+            </div>
+            <div class="card space-y-2.5">
+              <div class="lbl" data-i18n="lblCrop">Crop</div>
+              <div id="crop-grid" class="grid grid-cols-3 gap-1.5"></div>
+              <div class="grid grid-cols-2 gap-2">
+                <div><label class="lbl" data-i18n="lblSeason">Season</label><select id="input-season" class="inp" onchange="state.season=this.value; render()"></select></div>
+                <div><label class="lbl" data-i18n="lblSowing">Sowing date</label><input id="input-sow" type="date" class="inp" onchange="state.sowDate=this.value; render()" /></div>
+              </div>
+              <div id="due-info" class="text-[11px] text-slate-600 bg-slate-50 rounded-lg px-2 py-1.5"></div>
+            </div>
+
+            <div class="card space-y-1.5">
+              <div class="flex items-center justify-between"><div class="lbl" data-i18n="limitTitle">Your KCC limit (Year 1)</div><span class="text-[9px] text-slate-400">Scale of Finance: illustrative</span></div>
+              <div id="limit-rows" class="text-[11px] divide-y divide-slate-100"></div>
+              <div class="flex justify-between items-center pt-1.5 border-t border-slate-200"><span class="text-xs font-bold">Year-1 limit</span><span id="limit-total" class="text-lg font-extrabold text-emerald-700">₹0</span></div>
+              <div id="limit-years" class="text-[10px] text-slate-500"></div>
+              <div id="limit-flags" class="space-y-1"></div>
+            </div>
+
+            <div class="card space-y-2">
+              <div class="lbl" data-i18n="drawTitle">How much will you use this season?</div>
+              <div class="relative"><span class="absolute left-3 top-1/2 -translate-y-1/2 font-extrabold text-emerald-700 text-base pointer-events-none">₹</span>
+                <input id="input-draw" type="number" step="1000" class="inp text-base font-extrabold" style="padding-left:2rem" oninput="onDrawInput(this.value)" /></div>
+              <div class="text-[11px] text-slate-600">Amount: <b id="draw-formatted" class="text-emerald-700">₹0</b> <span class="text-slate-400">of limit <span id="draw-limit">₹0</span></span></div>
+              <input id="slider-draw" type="range" min="5000" step="1000" class="kisan-slider w-full" oninput="onDrawSlider(this.value)" />
+              <div class="text-[10px] text-slate-500">Interest is charged only on the amount you actually use, for the days you use it.</div>
+              <div id="interest-preview" class="grid grid-cols-2 gap-2 text-[11px]"></div>
+            </div>
+            <button id="btn-s3" onclick="goToStep(4)" class="btn-primary" data-i18n="continue">Continue</button>
+          </div>
+
+          <!-- STEP 4 -->
+          <div id="step-4" class="step-screen hidden step-fade space-y-3">
+            <h3 class="text-base font-extrabold text-slate-800" data-i18n="s4Title">Identity & credit checks</h3>
+            <div class="card flex flex-col items-center text-center">
+              <button onclick="verifyLiveness()" id="liveness-circle" class="relative w-24 h-24 rounded-full border-4 border-dashed border-emerald-400 bg-emerald-50 flex flex-col items-center justify-center transition hover:scale-105">
+                <span id="liveness-emoji" class="text-3xl">🙂</span>
+                <span id="liveness-text" class="text-[10px] font-bold text-emerald-700 mt-1" data-i18n="tapVerify">Tap to verify</span>
+              </button>
+              <div id="liveness-sub" class="text-[11px] text-slate-500 mt-2" data-i18n="blinkPrompt">Blink check confirms it's you</div>
+            </div>
+            <div class="card divide-y divide-slate-100 p-0">
+              <button onclick="verifyGeo()" class="w-full p-3 flex items-center justify-between text-left hover:bg-slate-50">
+                <div><div class="text-xs font-bold" data-i18n="geoTag">Geo-tag your field</div><div id="geo-sub" class="text-[10px] text-slate-500 font-mono">Stand in the field and tap</div></div>
+                <span id="geo-badge" class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-50 text-amber-700 border border-amber-200">Tap</span>
+              </button>
+              <div class="p-3 space-y-2">
+                <label class="flex items-start gap-2 text-[11px] text-slate-600"><input id="bureau-consent" type="checkbox" class="mt-0.5 w-4 h-4 accent-emerald-600" onchange="state.bureauConsent=this.checked; render()" /><span data-i18n="bureauConsent">I allow the bank to check my credit record and existing loans</span></label>
+                <button id="btn-credit" onclick="runCreditChecks()" class="w-full py-2 rounded-xl bg-slate-900 text-white text-xs font-bold disabled:opacity-40" data-i18n="runChecks">Run credit checks</button>
+                <div id="credit-results" class="space-y-1 text-[11px]"></div>
+              </div>
+            </div>
+            <div class="card flex items-center justify-between">
+              <div><div class="text-xs font-bold">Farm Trust Score</div><div class="text-[10px] text-slate-500">Land + KYC + bureau + field data</div></div>
+              <span id="phone-trust" class="text-lg font-extrabold text-emerald-700">–</span>
+            </div>
+            <button id="btn-s4" onclick="goToStep(5)" class="btn-primary" data-i18n="continue">Continue</button>
+          </div>
+
+          <!-- STEP 5 -->
+          <div id="step-5" class="step-screen hidden step-fade space-y-3">
+            <h3 class="text-base font-extrabold text-slate-800" data-i18n="s5Title">Choices & crop insurance</h3>
+            <div class="card space-y-2">
+              <div class="text-[11px] font-bold text-emerald-800 bg-emerald-50 rounded-lg px-2 py-1" data-i18n="optionalNote">Optional — your loan does not depend on these</div>
+              <label class="flex items-start gap-2.5 p-2 rounded-xl bg-slate-50 border border-slate-100"><input id="opt-sat" type="checkbox" class="mt-0.5 w-4 h-4 accent-emerald-600" onchange="state.optSat=this.checked; logConsent('Field-level satellite & weather alerts', this.checked)" /><div><div class="text-xs font-bold" data-i18n="optSat">Satellite & weather alerts for my field</div><div class="text-[10px] text-slate-500">Early warning of dry spells / heavy rain</div></div></label>
+              <label class="flex items-start gap-2.5 p-2 rounded-xl bg-slate-50 border border-slate-100"><input id="opt-repay" type="checkbox" class="mt-0.5 w-4 h-4 accent-emerald-600" onchange="state.optRepay=this.checked; logConsent('Auto-repay from crop sale (DPC/eNAM)', this.checked)" /><div><div class="text-xs font-bold" data-i18n="optRepay">Repay automatically when I sell crop (DPC / eNAM)</div><div class="text-[10px] text-slate-500">Helps you never miss the 4% rate</div></div></label>
+              <label class="flex items-start gap-2.5 p-2 rounded-xl bg-slate-50 border border-slate-100"><input id="opt-aa" type="checkbox" class="mt-0.5 w-4 h-4 accent-emerald-600" onchange="state.optAA=this.checked; logConsent('Account Aggregator bank statement', this.checked)" /><div><div class="text-xs font-bold" data-i18n="optAA">Share bank statement via Account Aggregator</div><div class="text-[10px] text-slate-500">May support a higher limit next year</div></div></label>
+            </div>
+            <div class="card space-y-2">
+              <div class="flex justify-between items-center"><div class="text-xs font-bold" data-i18n="insTitle">Crop insurance (PMFBY)</div><span class="text-[9px] text-slate-400">Opt-out is your choice</span></div>
+              <div id="ins-info" class="text-[11px] text-slate-600"></div>
+              <label class="flex items-center gap-2 p-2 rounded-xl border border-slate-200 text-xs font-bold"><input type="radio" name="ins" value="enrol" class="accent-emerald-600" onchange="setInsurance('enrol')" /><span data-i18n="insEnrol">Enrol me</span></label>
+              <label class="flex items-center gap-2 p-2 rounded-xl border border-slate-200 text-xs font-bold"><input type="radio" name="ins" value="optout" class="accent-emerald-600" onchange="setInsurance('optout')" /><span data-i18n="insOptOut">I do not want cover this season</span></label>
+              <div id="ins-warn" class="hidden text-[10px] text-amber-800 bg-amber-50 border border-amber-200 rounded-lg px-2 py-1">Without insurance, crop loss is not covered. Your opt-out declaration will be recorded.</div>
+            </div>
+            <div class="text-[10px] text-slate-500 flex gap-1.5"><span>🔒</span><span>Data used only for this loan, insurance and relief. You can withdraw optional consents any time in Settings.</span></div>
+            <button id="btn-s5" onclick="submitApplication()" class="btn-primary" data-i18n="submitApp">Submit application</button>
+          </div>
+
+          <!-- STEP 6 -->
+          <div id="step-6" class="step-screen hidden step-fade space-y-3">
+            <div class="flex items-center justify-between">
+              <h3 class="text-base font-extrabold text-slate-800" data-i18n="s6Title">Key Fact Statement</h3>
+              <button onclick="speakCurrentScreen()" class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center">🔊</button>
+            </div>
+            <div id="sanction-banner" class="rounded-2xl p-3 text-xs font-semibold border"></div>
+            <div id="sanction-demo-hint" class="hidden text-[10px] text-amber-900 bg-amber-100 border border-amber-300 rounded-lg px-2 py-1.5">🧪 <b>Demo:</b> open <b>Bank Portal → Application review</b> and click <b>✓ Sanction</b>. The farmer app will unlock eSign.</div>
+            <div id="kfs-table" class="bg-white rounded-2xl border border-slate-200 divide-y divide-slate-100"></div>
+            <div class="text-[9px] text-slate-400 px-1">* Illustrative values. Bank to load card rate, fees and cooling-off period from its board-approved policy.</div>
+            <label class="flex items-start gap-2 text-[11px] text-slate-700 card"><input id="kfs-read" type="checkbox" class="mt-0.5 w-4 h-4 accent-emerald-600" onchange="state.kfsRead=this.checked; if(this.checked) addLog('Farmer acknowledged Key Fact Statement','sky'); render()" /><span data-i18n="kfsRead">I have read / heard the Key Fact Statement</span></label>
+            <button id="btn-s6" onclick="goToStep(7)" class="btn-primary" data-i18n="toEsign">Continue to eSign</button>
+          </div>
+
+          <!-- STEP 7 -->
+          <div id="step-7" class="step-screen hidden step-fade space-y-3">
+            <h3 class="text-base font-extrabold text-slate-800" data-i18n="s7Title">Aadhaar eSign & e-stamp</h3>
+            <div class="card text-[11px] space-y-1" id="esign-summary"></div>
+            <div class="card space-y-2">
+              <div class="text-[11px] text-slate-600">The KCC agreement is signed with an Aadhaar OTP (IT Act-valid eSign) and e-stamped at Tamil Nadu stamp duty.</div>
+              <button id="btn-esign-otp" onclick="sendEsignOtp()" class="w-full py-2 rounded-xl bg-slate-900 text-white text-xs font-bold" data-i18n="sendOtp">Send OTP</button>
+              <div id="esign-otp-box" class="hidden space-y-2">
+                <div class="text-[11px] text-sky-800 bg-sky-50 border border-sky-200 rounded-lg px-2 py-1.5">📩 eSign OTP sent to +91 98401 •••19. <b>Demo: type any 6 digits</b>, then tap Sign.</div>
+                <input id="input-esign-otp" maxlength="6" inputmode="numeric" placeholder="Enter 6-digit OTP" class="inp tracking-[0.4em] text-center text-base" oninput="this.value=this.value.replace(/\D/g,'')" onkeydown="if(event.key==='Enter') signWithOtp()" />
+                <button onclick="signWithOtp()" class="w-full py-2 rounded-xl bg-emerald-600 text-white text-xs font-bold">✍️ <span data-i18n="signBtn">Sign</span></button>
+              </div>
+              <div id="esign-err" class="hidden text-[10px] text-rose-600 font-semibold">Enter a 6-digit OTP.</div>
+              <div id="esign-done" class="hidden rounded-xl bg-emerald-50 border border-emerald-200 p-2 text-[11px] text-emerald-900 space-y-0.5"></div>
+            </div>
+            <div class="text-[10px] text-slate-500 bg-slate-100 rounded-lg px-2 py-1.5">↩️ <b>Cooling-off:</b> you can exit within 3 days* by repaying the amount used plus interest for those days, with no penalty.</div>
+            <button id="btn-s7" onclick="activateKcc()" class="btn-primary" data-i18n="disburse">Activate KCC</button>
+          </div>
+
+          <!-- STEP 8 -->
+          <div id="step-8" class="step-screen hidden step-fade space-y-3">
+            <div id="weather-banner" class="rounded-2xl p-3 border text-[11px]"></div>
+            <div class="bg-gradient-to-br from-slate-800 to-emerald-900 text-white rounded-2xl p-4 shadow-md">
+              <div class="flex justify-between text-[10px] text-emerald-200 font-semibold"><span>RuPay Kisan Credit Card</span><span>KCC A/c XXXX4471</span></div>
+              <div class="grid grid-cols-3 gap-2 mt-3">
+                <div><div class="text-[9px] text-emerald-200 uppercase">Limit</div><div id="kcc-limit" class="text-sm font-extrabold">₹0</div></div>
+                <div><div class="text-[9px] text-emerald-200 uppercase">Used</div><div id="kcc-used" class="text-sm font-extrabold">₹0</div></div>
+                <div><div class="text-[9px] text-emerald-200 uppercase">Available</div><div id="kcc-avail" class="text-sm font-extrabold">₹0</div></div>
+              </div>
+              <div id="kcc-status" class="text-[10px] mt-2 text-emerald-100"></div>
+            </div>
+
+            <div class="card space-y-2">
+              <div class="lbl" data-i18n="useKcc">Use your KCC</div>
+              <button id="btn-pay-dealer" onclick="payDealer()" class="w-full p-2.5 rounded-xl bg-emerald-50 border border-emerald-200 text-left flex items-center justify-between hover:bg-emerald-100">
+                <span class="text-xs font-bold text-emerald-900">🌱 Pay Sri Murugan Agro Centre<br><span class="text-[10px] font-medium text-emerald-700">Certified seeds · UPI / RuPay KCC</span></span><span class="text-xs font-extrabold text-emerald-800">₹4,200</span>
+              </button>
+              <button id="btn-cash" onclick="withdrawCash()" class="w-full p-2.5 rounded-xl bg-sky-50 border border-sky-200 text-left flex items-center justify-between hover:bg-sky-100">
+                <span class="text-xs font-bold text-sky-900">👷 Withdraw cash for labour<br><span class="text-[10px] font-medium text-sky-700">ATM / Bank Mitra micro-ATM</span></span><span class="text-xs font-extrabold text-sky-800">₹6,000</span>
+              </button>
+              <div id="txn-list" class="text-[10px] text-slate-500 space-y-0.5"></div>
+            </div>
+
+            <div class="card space-y-2">
+              <div class="text-xs font-bold text-slate-800" data-i18n="repayTitle">Repay on time, pay only 4%</div>
+              <div id="repay-info" class="text-[11px] text-slate-600 space-y-1"></div>
+              <button id="btn-repay" onclick="repayNow()" class="w-full py-2 rounded-xl bg-emerald-600 text-white text-xs font-bold disabled:opacity-40" data-i18n="repayNow">Repay now (UPI)</button>
+            </div>
+
+            <div id="insurance-card" class="card space-y-2"></div>
+            <div id="relief-card" class="hidden rounded-2xl p-3 border-2 border-sky-300 bg-sky-50 text-[11px] text-sky-950 space-y-2"></div>
+
+            <div class="card">
+              <div class="lbl mb-3">Crop-cycle timeline</div>
+              <div id="timeline" class="flex items-center justify-between relative px-1"></div>
+            </div>
+            <button onclick="resetDemo()" class="w-full py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs" data-i18n="newApp">Start new application</button>
+          </div>
+        </div>
+
+        <button onclick="triggerVoiceFill()" id="mic-fab" title="Voice assistant" class="absolute bottom-4 right-4 w-12 h-12 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-lg flex items-center justify-center z-20">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19 10v2a7 7 0 01-14 0v-2M12 19v4m-4 0h8"/></svg>
+        </button>
+        <div id="voice-toast" class="hidden absolute left-4 right-4 bottom-20 bg-slate-900/95 text-white rounded-2xl px-3.5 py-2.5 shadow-xl flex items-center gap-2.5 text-xs z-30">
+          <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping shrink-0"></span><span id="voice-toast-text" class="font-medium"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BANK PORTAL ================= -->
+    <section id="backend-panel" class="lg:col-span-7 xl:col-span-8 lg:min-h-0 bg-slate-950 p-4 sm:p-6 overflow-y-auto space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h1 class="text-lg sm:text-xl font-bold text-white tracking-tight">Agri Credit Officer Portal</h1>
+          <div class="text-xs text-slate-400 flex flex-wrap items-center gap-2 mt-0.5">
+            <span class="inline-flex items-center gap-1 text-emerald-400 font-medium"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> Live sync</span>
+            <span>•</span><span class="font-mono">Kaveri Gramin Bank (demo) · Walajabad branch · Kancheepuram</span>
+          </div>
+        </div>
+        <div id="portal-weather-pill" class="px-3 py-1 rounded-full text-xs font-semibold"></div>
+      </div>
+
+      <!-- KPIs -->
+      <div class="grid grid-cols-2 md:grid-cols-3 2xl:grid-cols-6 gap-3">
+        <div class="pcard"><div class="ptitle">Active KCCs</div><div id="kpi-kcc" class="text-2xl font-bold text-white mt-1">1,284</div><div class="text-[11px] text-slate-400 mt-1">Walajabad branch</div></div>
+        <div class="pcard"><div class="ptitle">Limits / outstanding</div><div id="kpi-limits" class="text-2xl font-bold text-white mt-1">₹9.64 Cr</div><div id="kpi-out" class="text-[11px] text-slate-400 mt-1">Outstanding ₹6.12 Cr</div></div>
+        <div class="pcard"><div class="ptitle">Live risk index</div><div id="kpi-risk" class="text-2xl font-bold mt-1">Low</div><div id="kpi-risk-sub" class="text-[11px] text-slate-400 mt-1">Weather + overdue + concentration</div></div>
+        <div class="pcard"><div class="ptitle">Overdue (SMA) / NPA</div><div id="kpi-sma" class="text-2xl font-bold text-amber-300 mt-1">3.1%</div><div class="text-[11px] text-slate-400 mt-1">NPA 1.4% · crop-season norms</div></div>
+        <div class="pcard"><div class="ptitle">Insured farms (PMFBY)</div><div id="kpi-ins" class="text-2xl font-bold text-white mt-1">70%</div><div class="text-[11px] text-slate-400 mt-1">Of outstanding amount</div></div>
+        <div class="pcard"><div class="ptitle">Small & marginal share</div><div class="text-2xl font-bold text-white mt-1">82%</div><div class="text-[11px] text-slate-400 mt-1">Priority-sector sub-target</div></div>
+      </div>
+
+      <!-- Portal tabs -->
+      <div class="flex items-center gap-1 bg-slate-900/90 border border-slate-800 rounded-xl p-1 w-fit">
+        <button onclick="setPortalTab('app')" id="ptab-app" class="px-3 py-1.5 rounded-lg text-xs font-semibold">Application review</button>
+        <button onclick="setPortalTab('port')" id="ptab-port" class="px-3 py-1.5 rounded-lg text-xs font-semibold">Portfolio & risk analytics</button>
+      </div>
+
+      <div id="tab-app" class="space-y-4">
+      <div class="grid grid-cols-1 xl:grid-cols-12 gap-4">
+        <!-- Live application -->
+        <div class="xl:col-span-7 pcard space-y-3">
+          <div class="flex items-center justify-between gap-2 pb-3 border-b border-slate-800">
+            <div>
+              <div class="ptitle">Live application</div>
+              <div class="text-base font-bold text-white mt-0.5"><span id="be-name">Murugan K</span> <span id="be-channel" class="ml-1 text-[10px] font-semibold px-2 py-0.5 rounded-full bg-slate-800 text-slate-300">Self</span></div>
+            </div>
+            <span id="be-status" class="px-2.5 py-1 rounded-full text-xs font-bold"></span>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+            <div class="bg-slate-950/60 border border-slate-800 rounded-xl p-2.5"><div class="text-[10px] text-slate-400 uppercase">Category</div><div id="be-cat" class="text-xs font-bold text-white mt-0.5">–</div></div>
+            <div class="bg-slate-950/60 border border-slate-800 rounded-xl p-2.5"><div class="text-[10px] text-slate-400 uppercase">Land</div><div id="be-land" class="text-xs font-bold text-white mt-0.5">–</div></div>
+            <div class="bg-slate-950/60 border border-slate-800 rounded-xl p-2.5"><div class="text-[10px] text-slate-400 uppercase">Crop / season</div><div id="be-crop" class="text-xs font-bold text-white mt-0.5">–</div></div>
+            <div class="bg-slate-950/60 border border-slate-800 rounded-xl p-2.5"><div class="text-[10px] text-slate-400 uppercase">Limit / draw</div><div id="be-limit" class="text-xs font-bold text-emerald-400 mt-0.5">–</div></div>
+          </div>
+          <div id="be-chips" class="flex flex-wrap gap-1.5"></div>
+          <div class="rounded-xl border border-slate-800 bg-slate-950/60 p-3">
+            <div class="flex items-center justify-between"><span class="ptitle">Rule engine & sanction</span><span id="be-decision" class="text-[11px] font-bold"></span></div>
+            <ul id="be-reasons" class="mt-1.5 text-[11px] text-slate-300 list-disc pl-4 space-y-0.5"></ul>
+            <div class="flex gap-2 mt-2.5">
+              <button id="off-sanction" onclick="officerAction('sanction')" class="pbtn text-emerald-300 hover:bg-emerald-500/15">✓ Sanction</button>
+              <button id="off-refer" onclick="officerAction('refer')" class="pbtn text-amber-300 hover:bg-amber-500/15">↗ Refer for field visit</button>
+              <button id="off-reject" onclick="officerAction('reject')" class="pbtn text-rose-300 hover:bg-rose-500/15">✕ Reject</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trust score -->
+        <div class="xl:col-span-5 pcard flex flex-col">
+          <div class="ptitle">Farm trust score</div>
+          <div class="relative w-40 h-24 mx-auto mt-2">
+            <svg viewBox="0 0 200 115" class="w-full h-full">
+              <path d="M 20 100 A 80 80 0 0 1 180 100" fill="none" stroke="#1e293b" stroke-width="18" stroke-linecap="round"/>
+              <path id="gauge-arc" d="M 20 100 A 80 80 0 0 1 180 100" fill="none" stroke="#10b981" stroke-width="18" stroke-linecap="round" stroke-dasharray="251.3" stroke-dashoffset="251.3" class="transition-all duration-500"/>
+            </svg>
+            <div class="absolute inset-x-0 bottom-0 text-center"><div id="gauge-score" class="text-2xl font-extrabold text-white leading-none">0</div><div id="gauge-label" class="text-[10px] font-bold mt-1">–</div></div>
+          </div>
+          <div id="score-parts" class="mt-3 space-y-1.5"></div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 xl:grid-cols-12 gap-4">
+        <!-- Limit computation -->
+        <div class="xl:col-span-5 pcard">
+          <div class="ptitle mb-2">KCC limit computation (district SoF)</div>
+          <div id="be-limit-table" class="text-[11px] space-y-1"></div>
+          <div class="text-[10px] text-slate-500 mt-2">Scale of Finance per hectare is illustrative; load the DLTC-notified figures for each district and season.</div>
+        </div>
+        <!-- Scheme reporting -->
+        <div class="xl:col-span-7 pcard">
+          <div class="ptitle mb-2">Scheme & regulatory reporting</div>
+          <div id="be-reporting" class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-[11px]"></div>
+        </div>
+      </div>
+
+      <!-- Lifecycle -->
+      <div class="grid grid-cols-1 xl:grid-cols-12 gap-4">
+        <div class="xl:col-span-5 pcard space-y-2">
+          <div class="ptitle">Loan lifecycle simulator</div>
+          <button onclick="simulateDpcSale()" id="lc-dpc" class="pbtn w-full text-left text-emerald-300">🌾 Paddy sold at DPC / eNAM → auto-repay</button>
+          <button onclick="simulateMissedDue()" id="lc-miss" class="pbtn w-full text-left text-amber-300">⏰ Due date passes unpaid</button>
+          <button onclick="advanceSeason()" id="lc-season" class="pbtn w-full text-left text-rose-300">⏭️ One more crop season passes unpaid</button>
+        </div>
+        <div class="xl:col-span-7 pcard">
+          <div class="ptitle mb-2">Asset classification & monitoring</div>
+          <div id="asset-box" class="text-[11px] space-y-1.5"></div>
+        </div>
+      </div>
+
+      </div>
+
+      <div id="tab-port" class="hidden space-y-4">
+      <!-- Monitoring -->
+      <div class="grid grid-cols-1 xl:grid-cols-12 gap-4">
+        <div class="xl:col-span-8 pcard">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <div><div class="ptitle">Field & weather monitoring</div><div id="mon-source" class="text-[11px] text-slate-400 mt-0.5"></div></div>
+            <div class="flex items-center gap-2 text-xs">
+              <div class="bg-slate-950/70 border border-slate-800 rounded-lg px-2 py-1"><span class="text-slate-400">Rain:</span> <span id="wx-rain" class="font-bold">42 mm</span></div>
+              <div class="bg-slate-950/70 border border-slate-800 rounded-lg px-2 py-1"><span class="text-slate-400">Soil moisture:</span> <span id="wx-moist" class="font-bold">68%</span></div>
+              <div class="bg-slate-950/70 border border-slate-800 rounded-lg px-2 py-1"><span class="text-slate-400">NDVI:</span> <span id="wx-ndvi" class="font-bold">0.71</span></div>
+              <div class="bg-slate-950/70 border border-slate-800 rounded-lg px-2 py-1"><span class="text-slate-400">Temp:</span> <span id="wx-temp" class="font-bold">29°C</span></div>
+            </div>
+          </div>
+          <div class="bg-slate-950/60 border border-slate-800 rounded-xl p-3">
+            <svg viewBox="0 0 460 120" class="w-full h-28 overflow-visible">
+              <line x1="0" y1="20" x2="460" y2="20" stroke="#1e293b" stroke-dasharray="3 3"/><line x1="0" y1="60" x2="460" y2="60" stroke="#1e293b" stroke-dasharray="3 3"/><line x1="0" y1="100" x2="460" y2="100" stroke="#334155"/>
+              <polygon id="chart-area" points="" class="transition-all duration-500"/>
+              <polyline id="chart-line" points="" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="transition-all duration-500"/>
+              <circle id="chart-dot" cx="450" cy="55" r="5" stroke="#0f172a" stroke-width="2"/>
+              <text x="10" y="116" fill="#64748b" font-size="10">W1</text><text x="85" y="116" fill="#64748b" font-size="10">W2</text><text x="160" y="116" fill="#64748b" font-size="10">W3</text><text x="235" y="116" fill="#64748b" font-size="10">W4</text><text x="310" y="116" fill="#64748b" font-size="10">W5</text><text x="385" y="116" fill="#64748b" font-size="10">W6</text><text x="430" y="116" fill="#94a3b8" font-size="10" font-weight="bold">NOW</text>
+            </svg>
+          </div>
+          <div id="mon-status" class="mt-2 text-[11px] rounded-lg px-3 py-2 border"></div>
+        </div>
+        <div class="xl:col-span-4 pcard space-y-2">
+          <div class="ptitle">Early-warning simulator</div>
+          <div class="text-[11px] text-slate-500">Satellite alerts start a field check. They do not change the loan by themselves.</div>
+          <button onclick="setWeather('normal')" id="sim-normal" class="pbtn w-full text-left text-emerald-300">🌤️ Normal season</button>
+          <button onclick="setWeather('dry')" id="sim-dry" class="pbtn w-full text-left text-amber-300">☀️ Dry-spell alert</button>
+          <button onclick="setWeather('rain')" id="sim-rain" class="pbtn w-full text-left text-rose-300">🌧️ Excess-rain alert</button>
+          <div class="border-t border-slate-800 pt-2">
+            <button onclick="declareCalamity()" id="sim-calamity" class="pbtn w-full text-left text-sky-300">🏛️ State notifies calamity (crop loss ≥33%)</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Portfolio analytics -->
+      <div class="grid grid-cols-1 xl:grid-cols-12 gap-4">
+        <div class="xl:col-span-7 pcard">
+          <div class="flex items-center justify-between mb-1"><div class="ptitle">Village risk map</div><span class="text-[10px] text-slate-500">Outstanding ₹ Cr · overdue % · water source</span></div>
+          <div class="text-[11px] text-slate-500 mb-2" id="village-note">Risk status updates with the weather alert.</div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-[11px]">
+              <thead><tr class="text-slate-500 text-left border-b border-slate-800">
+                <th class="py-1.5 font-semibold">Village</th><th class="font-semibold text-right">KCCs</th><th class="font-semibold text-right">Outstanding</th><th class="font-semibold text-right">Overdue</th><th class="font-semibold text-right">Rain-fed</th><th class="font-semibold text-right">Insured</th><th class="font-semibold text-right pr-1">Status</th>
+              </tr></thead>
+              <tbody id="village-table"></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="xl:col-span-5 pcard">
+          <div class="ptitle">Weather stress test</div>
+          <div class="text-[11px] text-slate-500 mt-0.5 mb-2">If the current alert turns into real crop loss, how much of the book is exposed?</div>
+          <div id="stress-box" class="space-y-2"></div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 xl:grid-cols-12 gap-4">
+        <div class="xl:col-span-5 pcard">
+          <div class="flex items-center justify-between mb-2"><div class="ptitle">Exposure by crop</div><span class="text-[10px] text-slate-500">₹ Cr outstanding</span></div>
+          <div id="crop-bars" class="space-y-2"></div>
+        </div>
+        <div class="xl:col-span-7 pcard">
+          <div class="flex items-center justify-between mb-1"><div class="ptitle">Repayment calendar 2027</div><span class="text-[10px] text-slate-500">₹ Cr falling due each month</span></div>
+          <div class="text-[11px] text-slate-500 mb-2">Months above ₹0.9 Cr are concentration risk: one bad harvest hits many loans at once.</div>
+          <div id="maturity-chart" class="flex items-end gap-1.5 h-36 pt-4"></div>
+          <div id="maturity-labels" class="flex gap-1.5 mt-1"></div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 xl:grid-cols-12 gap-4">
+        <div class="xl:col-span-7 pcard">
+          <div class="ptitle mb-2">Asset quality (share of outstanding)</div>
+          <div id="aq-bar" class="flex h-6 rounded-md overflow-hidden gap-[2px]"></div>
+          <div id="aq-legend" class="grid grid-cols-2 sm:grid-cols-5 gap-2 mt-3 text-[11px]"></div>
+          <div class="text-[10px] text-slate-500 mt-3">SMA = overdue but not yet NPA. A crop loan becomes NPA when overdue for 2 crop seasons (short-duration) or 1 crop season (long-duration). Calamity-rescheduled loans stay Standard.</div>
+        </div>
+        <div class="xl:col-span-5 pcard">
+          <div class="flex items-center justify-between mb-2"><div class="ptitle">End-use of KCC drawals</div><span class="text-[10px] text-slate-500">Last 90 days</span></div>
+          <div id="enduse-bars" class="space-y-2"></div>
+          <div class="text-[10px] text-slate-500 mt-2">Unclassified cash above 15% triggers end-use verification visits.</div>
+        </div>
+      </div>
+
+      </div>
+
+
+      <div class="pcard">
+        <div class="flex items-center justify-between mb-2"><span class="ptitle">Audit log</span><button onclick="clearLogs()" class="text-[10px] font-semibold text-slate-500 hover:text-slate-300">Clear</button></div>
+        <div id="audit-log" class="bg-slate-950/70 border border-slate-800 rounded-xl p-2.5 max-h-48 overflow-y-auto font-mono text-[11px] space-y-1"></div>
+      </div>
+    </section>
+  </main>
+
+<script>
+// ===================== CONFIG (illustrative) =====================
+const CARD_RATE = 0.0925;      // bank's normal KCC rate after due date (illustrative)
+const MISS_RATE = 0.07;        // lending rate under MISS
+const PRI = 0.03;              // prompt repayment incentive
+const MISS_CAP = 300000;       // subvention limit per farmer
+const COLLATERAL_FREE = 200000;
+const COOLING_OFF_DAYS = 3;    // illustrative, per board policy
+const HA_PER_ACRE = 0.404686;
+const TODAY = new Date(); TODAY.setHours(0,0,0,0);
+
+const LAND = {
+  '142/3':  { owner: 'Murugan K',    patta: '1187', ha: 0.40, lastCrop: 'Paddy (Samba)', otherLoan: null },
+  '142/4B': { owner: 'Murugan K',    patta: '1187', ha: 1.01, lastCrop: 'Paddy (Samba)', otherLoan: null },
+  '210/1':  { owner: 'Murugan K',    patta: '2204', ha: 2.83, lastCrop: 'Sugarcane',     otherLoan: 'PACS crop loan ₹48,000 outstanding' },
+};
+
+// Scale of Finance per hectare (illustrative) and season mapping
+const CROPS = {
+  Paddy:     { emoji: '🌾', sof: 90000,  name: { en: 'Paddy', hi: 'धान', ta: 'நெல்' },
+               seasons: { Navarai: { dur: 4, pm: 'rabi' }, Kuruvai: { dur: 4, pm: 'kharif' }, Samba: { dur: 6, pm: 'rabi' }, Thaladi: { dur: 5, pm: 'rabi' } } },
+  Groundnut: { emoji: '🥜', sof: 65000,  name: { en: 'Groundnut', hi: 'मूंगफली', ta: 'நிலக்கடலை' },
+               seasons: { Kharif: { dur: 4, pm: 'kharif' }, Rabi: { dur: 4, pm: 'rabi' } } },
+  Blackgram: { emoji: '🫘', sof: 38000,  name: { en: 'Black gram', hi: 'उड़द', ta: 'உளுந்து' },
+               seasons: { Rabi: { dur: 3, pm: 'rabi' }, Kharif: { dur: 3, pm: 'kharif' } } },
+  Millets:   { emoji: '🌿', sof: 32000,  name: { en: 'Millets', hi: 'मोटा अनाज', ta: 'சிறுதானியம்' },
+               seasons: { Kharif: { dur: 4, pm: 'kharif' }, Rabi: { dur: 4, pm: 'rabi' } } },
+  Sugarcane: { emoji: '🎋', sof: 165000, name: { en: 'Sugarcane', hi: 'गन्ना', ta: 'கரும்பு' },
+               seasons: { Annual: { dur: 12, pm: 'commercial' } } },
+  Banana:    { emoji: '🍌', sof: 210000, name: { en: 'Banana', hi: 'केला', ta: 'வாழை' },
+               seasons: { Annual: { dur: 12, pm: 'commercial' } } },
+};
+const PREM = { kharif: 0.02, rabi: 0.015, commercial: 0.05 };
+
+const I18N = {
+  en: { listen:'Listen', namaste:'Namaste, Kisan!', heroTitle:'Kisan Credit Card in minutes', heroRate:'7% p.a. · only 4% if you repay on time', heroBadge:'No collateral up to ₹2 lakh', selectLang:'Language', whoFills:'Who is filling this form?', self:'Myself', assisted:'With Bank Mitra', quickNeed:'What do you need money for?', needInputs:'Seeds & fertiliser', needLabour:'Labour wages', needMachine:'Machine hire', needOther:'Other crop costs', applyBtn:'Apply for KCC', s2Title:'You & your land', voiceFill:'Voice fill', lblName:'Farmer name', lblMobile:'Mobile', aadhaarTitle:'Aadhaar e-KYC', aadhaarConsent:'I agree to share my Aadhaar with the bank for e-KYC', sendOtp:'Send OTP', verify:'Verify', landTitle:'Land details', owner:'Owner', tenant:'Tenant', sharecropper:'Sharecropper', lblSurvey:'Survey number', fetchLand:'Fetch Patta / Chitta', lblCultArea:'Area you cultivate (acres)', leaseDoc:'Lease agreement / Loan Eligibility Card uploaded', jlg:'I am in a Joint Liability Group', continue:'Continue', s3Title:'Crop & KCC limit', lblCrop:'Crop', lblSeason:'Season', lblSowing:'Sowing date', limitTitle:'Your KCC limit (Year 1)', drawTitle:'How much will you use this season?', s4Title:'Identity & credit checks', tapVerify:'Tap to verify', blinkPrompt:"Blink check confirms it's you", geoTag:'Geo-tag your field', bureauConsent:'I allow the bank to check my credit record and existing loans', runChecks:'Run credit checks', s5Title:'Choices & crop insurance', optionalNote:'Optional — your loan does not depend on these', optSat:'Satellite & weather alerts for my field', optRepay:'Repay automatically when I sell crop (DPC / eNAM)', optAA:'Share bank statement via Account Aggregator', insTitle:'Crop insurance (PMFBY)', insEnrol:'Enrol me', insOptOut:'I do not want cover this season', submitApp:'Submit application', s6Title:'Key Fact Statement', kfsRead:'I have read / heard the Key Fact Statement', toEsign:'Continue to eSign', s7Title:'Aadhaar eSign & e-stamp', signBtn:'Sign', disburse:'Activate KCC', useKcc:'Use your KCC', repayTitle:'Repay on time, pay only 4%', repayNow:'Repay now (UPI)', newApp:'Start new application', stepOf:'Step {s} of 8' },
+  hi: { listen:'सुनें', namaste:'नमस्ते किसान भाई!', heroTitle:'मिनटों में किसान क्रेडिट कार्ड', heroRate:'7% सालाना · समय पर चुकाने पर केवल 4%', heroBadge:'₹2 लाख तक कोई गिरवी नहीं', selectLang:'भाषा', whoFills:'यह फ़ॉर्म कौन भर रहा है?', self:'स्वयं', assisted:'बैंक मित्र के साथ', quickNeed:'पैसा किस लिए चाहिए?', needInputs:'बीज और खाद', needLabour:'मज़दूरी', needMachine:'मशीन किराया', needOther:'अन्य फसल खर्च', applyBtn:'KCC के लिए आवेदन करें', s2Title:'आप और आपकी ज़मीन', voiceFill:'बोलकर भरें', lblName:'किसान का नाम', lblMobile:'मोबाइल', aadhaarTitle:'आधार e-KYC', aadhaarConsent:'मैं e-KYC के लिए बैंक को अपना आधार देने के लिए सहमत हूँ', sendOtp:'OTP भेजें', verify:'सत्यापित करें', landTitle:'ज़मीन का विवरण', owner:'मालिक', tenant:'किरायेदार', sharecropper:'बटाईदार', lblSurvey:'सर्वे नंबर', fetchLand:'पट्टा / चिट्टा लाएं', lblCultArea:'खेती का क्षेत्र (एकड़)', leaseDoc:'पट्टा अनुबंध / ऋण पात्रता कार्ड अपलोड किया', jlg:'मैं संयुक्त देयता समूह (JLG) का सदस्य हूँ', continue:'आगे बढ़ें', s3Title:'फसल और KCC सीमा', lblCrop:'फसल', lblSeason:'मौसम', lblSowing:'बुवाई की तारीख', limitTitle:'आपकी KCC सीमा (वर्ष 1)', drawTitle:'इस मौसम में कितना उपयोग करेंगे?', s4Title:'पहचान और क्रेडिट जांच', tapVerify:'सत्यापित करें', blinkPrompt:'पहचान के लिए पलक झपकाएं', geoTag:'खेत की लोकेशन दर्ज करें', bureauConsent:'मैं बैंक को मेरा क्रेडिट रिकॉर्ड और मौजूदा ऋण जांचने की अनुमति देता हूँ', runChecks:'क्रेडिट जांच करें', s5Title:'विकल्प और फसल बीमा', optionalNote:'वैकल्पिक — आपका ऋण इन पर निर्भर नहीं है', optSat:'मेरे खेत के लिए सैटेलाइट व मौसम अलर्ट', optRepay:'फसल बेचने पर अपने आप भुगतान (DPC / eNAM)', optAA:'अकाउंट एग्रीगेटर से बैंक स्टेटमेंट साझा करें', insTitle:'फसल बीमा (PMFBY)', insEnrol:'मुझे नामांकित करें', insOptOut:'मुझे इस मौसम में बीमा नहीं चाहिए', submitApp:'आवेदन जमा करें', s6Title:'मुख्य तथ्य विवरण (KFS)', kfsRead:'मैंने मुख्य तथ्य विवरण पढ़/सुन लिया है', toEsign:'eSign पर जाएं', s7Title:'आधार eSign और ई-स्टांप', signBtn:'हस्ताक्षर', disburse:'KCC चालू करें', useKcc:'अपना KCC इस्तेमाल करें', repayTitle:'समय पर चुकाएं, केवल 4% दें', repayNow:'अभी चुकाएं (UPI)', newApp:'नया आवेदन शुरू करें', stepOf:'चरण {s} / 8' },
+  ta: { listen:'கேட்கவும்', namaste:'வணக்கம் விவசாயி!', heroTitle:'சில நிமிடங்களில் கிசான் கடன் அட்டை', heroRate:'ஆண்டுக்கு 7% · சரியான நேரத்தில் செலுத்தினால் 4% மட்டுமே', heroBadge:'₹2 லட்சம் வரை அடமானம் தேவையில்லை', selectLang:'மொழி', whoFills:'இந்தப் படிவத்தை யார் நிரப்புகிறார்கள்?', self:'நானே', assisted:'வங்கி நண்பர் உதவியுடன்', quickNeed:'பணம் எதற்குத் தேவை?', needInputs:'விதை & உரம்', needLabour:'கூலி', needMachine:'இயந்திர வாடகை', needOther:'பிற பயிர் செலவு', applyBtn:'KCC-க்கு விண்ணப்பிக்கவும்', s2Title:'நீங்களும் உங்கள் நிலமும்', voiceFill:'குரல் பதிவு', lblName:'விவசாயி பெயர்', lblMobile:'கைபேசி', aadhaarTitle:'ஆதார் e-KYC', aadhaarConsent:'e-KYC-க்காக என் ஆதாரை வங்கியுடன் பகிர ஒப்புக்கொள்கிறேன்', sendOtp:'OTP அனுப்பு', verify:'சரிபார்', landTitle:'நில விவரம்', owner:'உரிமையாளர்', tenant:'குத்தகைதாரர்', sharecropper:'பங்கு விவசாயி', lblSurvey:'சர்வே எண்', fetchLand:'பட்டா / சிட்டா பெறவும்', lblCultArea:'பயிரிடும் பரப்பு (ஏக்கர்)', leaseDoc:'குத்தகை ஒப்பந்தம் / கடன் தகுதி அட்டை பதிவேற்றப்பட்டது', jlg:'நான் கூட்டுப் பொறுப்புக் குழுவில் (JLG) உள்ளேன்', continue:'தொடரவும்', s3Title:'பயிர் & KCC வரம்பு', lblCrop:'பயிர்', lblSeason:'பருவம்', lblSowing:'விதைப்பு தேதி', limitTitle:'உங்கள் KCC வரம்பு (ஆண்டு 1)', drawTitle:'இந்தப் பருவத்தில் எவ்வளவு பயன்படுத்துவீர்கள்?', s4Title:'அடையாள & கடன் சரிபார்ப்பு', tapVerify:'சரிபார்க்கவும்', blinkPrompt:'அடையாளத்திற்காக கண் சிமிட்டவும்', geoTag:'வயலின் இருப்பிடத்தைக் குறிக்கவும்', bureauConsent:'என் கடன் பதிவையும் உள்ள கடன்களையும் வங்கி சரிபார்க்க அனுமதிக்கிறேன்', runChecks:'கடன் சரிபார்ப்பு செய்', s5Title:'விருப்பங்கள் & பயிர் காப்பீடு', optionalNote:'விருப்பத்திற்குரியவை — உங்கள் கடன் இவற்றைச் சார்ந்தது அல்ல', optSat:'என் வயலுக்கு செயற்கைக்கோள் & வானிலை எச்சரிக்கை', optRepay:'பயிர் விற்கும்போது தானாகத் திருப்பிச் செலுத்து (DPC / eNAM)', optAA:'அக்கவுண்ட் அக்ரிகேட்டர் மூலம் வங்கி அறிக்கை பகிர்', insTitle:'பயிர் காப்பீடு (PMFBY)', insEnrol:'என்னைச் சேர்க்கவும்', insOptOut:'இந்தப் பருவத்தில் காப்பீடு வேண்டாம்', submitApp:'விண்ணப்பத்தைச் சமர்ப்பிக்கவும்', s6Title:'முக்கிய விவர அறிக்கை (KFS)', kfsRead:'முக்கிய விவர அறிக்கையைப் படித்தேன் / கேட்டேன்', toEsign:'eSign-க்குச் செல்லவும்', s7Title:'ஆதார் eSign & இ-முத்திரை', signBtn:'கையொப்பம்', disburse:'KCC-ஐ செயல்படுத்து', useKcc:'உங்கள் KCC-ஐப் பயன்படுத்தவும்', repayTitle:'சரியான நேரத்தில் செலுத்தி 4% மட்டும் கட்டவும்', repayNow:'இப்போது செலுத்து (UPI)', newApp:'புதிய விண்ணப்பம்', stepOf:'படி {s} / 8' }
+};
+
+// ===================== STATE =====================
+function isoDate(d) { const z = new Date(d.getTime() - d.getTimezoneOffset() * 60000); return z.toISOString().slice(0, 10); }
+function addDays(d, n) { const x = new Date(d); x.setDate(x.getDate() + n); return x; }
+function addMonths(d, n) { const x = new Date(d); x.setMonth(x.getMonth() + n); return x; }
+function fmtDate(d) { return d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }); }
+function inr(n) { return '₹' + Math.round(Number(n) || 0).toLocaleString('en-IN'); }
+
+function defaultState() {
+  return {
+    lang: (typeof state !== 'undefined' && state.lang) || 'en',
+    step: 1, maxStep: 1, channel: 'self', need: 'inputs',
+    name: 'Murugan K', mobile: '+91 98401 42819', farmerId: '',
+    ekycConsent: false, otpSent: false, ekyc: false,
+    tenure: 'owner', surveyKey: '142/4B', landFetched: false, tenantAcres: 1.5, leaseDoc: false, jlg: false,
+    crop: 'Paddy', season: 'Navarai', sowDate: isoDate(addDays(TODAY, 10)), draw: 60000,
+    liveness: false, geotag: false, bureauConsent: false, cic: false, cicScore: null, dedupClear: null, pmkisan: false,
+    optSat: false, optRepay: false, optAA: false, insurance: null,
+    submitted: false, sanction: 'none', reasons: [], kfsRead: false,
+    esignOtpSent: false, signed: false, estampId: '', disbursed: false, disbursedOn: null,
+    used: 0, txns: [], weather: 'normal', calamity: false, restructured: false, lossReported: false,
+    loanStatus: 'none', fvTask: null,
+    kpi: { kcc: 1284, limitsCr: 9.64, outCr: 6.12 },
+  };
+}
+var state = defaultState();
+
+// ===================== CALCULATIONS =====================
+function effectiveHa() {
+  if (state.tenure === 'owner') return state.landFetched ? LAND[state.surveyKey].ha : 0;
+  return Math.max(0, (Number(state.tenantAcres) || 0) * HA_PER_ACRE);
+}
+function farmerCategory(ha) {
+  if (!ha) return null;
+  if (ha <= 1) return 'Marginal farmer (≤1 ha)';
+  if (ha <= 2) return 'Small farmer (1–2 ha)';
+  return 'Other farmer (>2 ha)';
+}
+function computeLimit() {
+  const c = CROPS[state.crop], s = c.seasons[state.season];
+  const ha = effectiveHa();
+  const base = c.sof * ha;
+  const post = 0.10 * base, repair = 0.20 * base;
+  const premRate = PREM[s.pm];
+  const ins = state.insurance === 'optout' ? 0 : base * premRate;
+  const y1 = Math.round((base + post + repair + ins) / 100) * 100;
+  const years = [0, 1, 2, 3, 4].map(i => Math.round(y1 * Math.pow(1.1, i) / 100) * 100);
+  return { ha, base, post, repair, ins, premRate, y1, years, sumInsured: base, farmerPrem: base * premRate };
+}
+function computeDue() {
+  const c = CROPS[state.crop], s = c.seasons[state.season];
+  const sow = new Date(state.sowDate + 'T00:00:00');
+  const harvest = addMonths(sow, s.dur);
+  let due = addMonths(sow, s.dur + 2);
+  const start = state.disbursedOn || TODAY;
+  const cap = addMonths(start, 12);
+  let capped = false;
+  if (due > cap) { due = cap; capped = true; }
+  if (due < addDays(start, 30)) due = addDays(start, 30);
+  if (state.restructured) due = addMonths(due, 12);
+  const days = Math.max(1, Math.round((due - start) / 864e5));
+  return { sow, harvest, due, days, capped, dur: s.dur, long: s.dur >= 12 };
+}
+function interestFor(amt, days) {
+  const sub = Math.min(amt, MISS_CAP), extra = Math.max(0, amt - MISS_CAP);
+  const extraInt = extra * CARD_RATE * days / 365;
+  return {
+    i7: sub * MISS_RATE * days / 365 + extraInt,
+    i4: sub * (MISS_RATE - PRI) * days / 365 + extraInt,
+    iCard: amt * CARD_RATE * days / 365,
+  };
+}
+function nameMatches() {
+  if (state.tenure !== 'owner' || !state.landFetched) return true;
+  const norm = s => (s || '').trim().toLowerCase().split(/\s+/)[0];
+  return norm(state.name) === norm(LAND[state.surveyKey].owner);
+}
+function landOk() {
+  if (state.tenure === 'owner') return state.landFetched;
+  return (Number(state.tenantAcres) || 0) > 0 && state.leaseDoc;
+}
+function computeTrust() {
+  const parts = [];
+  const landPts = state.tenure === 'owner' ? (state.landFetched ? (nameMatches() ? 20 : 8) : 0) : (state.leaseDoc ? (state.jlg ? 15 : 10) : 0);
+  parts.push({ label: 'Land record verified', pts: landPts, max: 20 });
+  parts.push({ label: 'Aadhaar e-KYC + liveness', pts: (state.ekyc ? 8 : 0) + (state.liveness ? 7 : 0), max: 15 });
+  parts.push({ label: 'Field geo-tag matches parcel', pts: state.geotag ? 10 : 0, max: 10 });
+  parts.push({ label: 'Credit bureau record', pts: state.cic ? (state.cicScore >= 720 ? 20 : 12) : 0, max: 20 });
+  parts.push({ label: 'No duplicate KCC / PACS loan', pts: state.cic ? (state.dedupClear ? 15 : 3) : 0, max: 15 });
+  parts.push({ label: 'Drawing within Scale of Finance', pts: effectiveHa() > 0 ? 10 : 0, max: 10 });
+  parts.push({ label: 'PM-KISAN / AgriStack linkage', pts: (state.pmkisan ? 5 : 0) + (state.farmerId ? 5 : 0), max: 10 });
+  let score = parts.reduce((a, p) => a + p.pts, 0);
+  let wx = 0;
+  if (state.weather !== 'normal') wx -= 8;
+  if (state.calamity) wx -= 10;
+  if (wx) parts.push({ label: 'Weather / calamity adjustment', pts: wx, max: 0 });
+  score = Math.max(0, Math.min(100, score + wx));
+  return { score, parts };
+}
+function sanctionReasons() {
+  const L = computeLimit(), r = [];
+  if (!state.ekyc) r.push('Aadhaar e-KYC not completed');
+  if (state.tenure !== 'owner') r.push('Tenant/sharecropper: branch to verify lease document' + (state.jlg ? ' and JLG membership' : ''));
+  if (state.tenure === 'owner' && !nameMatches()) r.push('Applicant name differs from Patta owner name');
+  if (!state.liveness) r.push('Liveness check pending');
+  if (!state.geotag) r.push('Field geo-tag missing');
+  if (!state.cic) r.push('Credit bureau check not run');
+  if (state.cic && !state.dedupClear) r.push('Existing loan found on same land: ' + LAND[state.surveyKey].otherLoan);
+  if (state.cic && state.cicScore < 700) r.push('Bureau score below auto-sanction cut-off (700)');
+  if (L.y1 > COLLATERAL_FREE) r.push('Limit above ₹2 lakh: charge/mortgage on land to be created');
+  return r;
+}
+
+// ===================== LOG =====================
+function addLog(msg, tone = 'slate') {
+  const log = document.getElementById('audit-log');
+  const color = { emerald: 'text-emerald-400', amber: 'text-amber-300', rose: 'text-rose-400', sky: 'text-sky-400', slate: 'text-slate-300' }[tone] || 'text-slate-300';
+  const row = document.createElement('div');
+  row.className = color;
+  row.innerHTML = `<span class="text-slate-500">[${new Date().toTimeString().slice(0, 8)}]</span> ${msg}`;
+  log.appendChild(row); log.scrollTop = log.scrollHeight;
+}
+function clearLogs() { document.getElementById('audit-log').innerHTML = ''; addLog('Audit log cleared'); }
+function logConsent(what, on) { addLog(`Consent ${on ? 'GIVEN' : 'withdrawn'}: ${what} (timestamped)`, on ? 'sky' : 'slate'); render(); }
+
+// ===================== LANGUAGE / VIEW / NAV =====================
+function setLang(lang) {
+  state.lang = lang;
+  ['en', 'hi', 'ta'].forEach((l, i) => {
+    document.getElementById(`lang-btn-${l}`).className = `px-2.5 py-1 text-xs font-semibold rounded-md transition ${l === lang ? 'bg-emerald-600 text-white' : 'text-slate-300 hover:text-white'}`;
+    const card = document.querySelectorAll('.app-lang')[i]; if (card) card.classList.toggle('on', l === lang);
+  });
+  const dict = I18N[lang];
+  document.querySelectorAll('[data-i18n]').forEach(el => { const k = el.getAttribute('data-i18n'); if (dict[k]) el.textContent = dict[k]; });
+  render();
+}
+function setView(mode) {
+  const f = document.getElementById('farmer-panel'), b = document.getElementById('backend-panel');
+  f.classList.toggle('hidden', mode === 'backend'); b.classList.toggle('hidden', mode === 'farmer');
+  f.classList.toggle('lg:col-span-12', mode === 'farmer'); b.classList.toggle('lg:col-span-12', mode === 'backend');
+  ['lg:col-span-5', 'xl:col-span-4'].forEach(c => f.classList.toggle(c, mode === 'split'));
+  ['lg:col-span-7', 'xl:col-span-8'].forEach(c => b.classList.toggle(c, mode === 'split'));
+  ['split', 'farmer', 'backend'].forEach(v => {
+    const btn = document.getElementById(`view-btn-${v}`);
+    btn.className = `px-2.5 py-1 text-xs font-medium rounded-md transition ${v === mode ? 'bg-slate-700 text-white' : 'text-slate-400 hover:text-white'}`;
+    const m = document.getElementById(`mview-btn-${v}`);
+    if (m) m.className = `px-2.5 py-1 text-xs font-medium rounded-md ${v === mode ? 'bg-emerald-600 text-white' : 'text-slate-300'}`;
+  });
+}
+function goToStep(n) {
+  state.step = n; state.maxStep = Math.max(state.maxStep, n);
+  document.querySelectorAll('.step-screen').forEach(s => s.classList.add('hidden'));
+  document.getElementById(`step-${n}`).classList.remove('hidden');
+  document.getElementById('phone-body').scrollTop = 0;
+  render();
+}
+function renderDots() {
+  const wrap = document.getElementById('step-dots');
+  wrap.innerHTML = '';
+  for (let s = 1; s <= 8; s++) {
+    const b = document.createElement('button');
+    const reachable = s <= state.maxStep && !(state.disbursed && s < 8) && !(state.submitted && s < 6 && s !== state.step);
+    b.className = `flex-1 h-1.5 rounded-full transition-all ${s <= state.step ? 'bg-white' : 'bg-white/30'} ${reachable ? 'cursor-pointer' : 'cursor-default'}`;
+    b.title = `Step ${s}`;
+    if (reachable) b.onclick = () => goToStep(s);
+    wrap.appendChild(b);
+  }
+  document.getElementById('step-subtitle').textContent = (I18N[state.lang].stepOf).replace('{s}', state.step);
+}
+
+// ===================== STEP 1 =====================
+function setChannel(ch) {
+  state.channel = ch;
+  addLog(ch === 'bc' ? 'Assisted channel: Bank Mitra BC-TN-0412 logged in for farmer' : 'Self-service channel selected', 'sky');
+  render();
+}
+function selectNeed(n) { state.need = n; addLog(`Purpose selected: ${n}`); render(); }
+
+// ===================== STEP 2 =====================
+function sendAadhaarOtp() {
+  if (!state.ekycConsent) return;
+  state.otpSent = true; addLog('Aadhaar OTP requested from UIDAI (consent recorded)', 'sky'); render();
+  setTimeout(() => { const i = document.getElementById('input-otp'); i.scrollIntoView({ block: 'center' }); i.focus(); }, 50);
+}
+function verifyAadhaarOtp() {
+  const v = document.getElementById('input-otp').value.trim();
+  const err = document.getElementById('otp-err');
+  if (!/^\d{6}$/.test(v)) { err.classList.remove('hidden'); return; }
+  err.classList.add('hidden'); state.ekyc = true;
+  addLog(`Aadhaar e-KYC verified for ${state.name} (masked XXXX XXXX 8823 stored)`, 'emerald'); render();
+}
+function setTenure(t) { state.tenure = t; resetChecksForLand(); addLog(`Land tenure: ${t}`); render(); }
+function resetChecksForLand() { state.geotag = false; state.cic = false; state.cicScore = null; state.dedupClear = null; }
+function fetchLand() {
+  state.landFetched = true;
+  const r = LAND[state.surveyKey];
+  addLog(`Patta/Chitta fetched: S.No ${state.surveyKey}, Patta ${r.patta}, ${r.ha.toFixed(2)} ha`, 'emerald');
+  if (!nameMatches()) addLog('Name mismatch between applicant and Patta owner — flagged', 'amber');
+  render();
+}
+
+// ===================== STEP 3 =====================
+function setCrop(c) {
+  state.crop = c; state.season = Object.keys(CROPS[c].seasons)[0];
+  addLog(`Crop set to ${c} (${state.season})`); render();
+}
+function onDrawInput(v) { state.draw = Number(v) || 0; render(true); }
+function onDrawSlider(v) { state.draw = Number(v); render(); }
+function triggerVoiceFill() {
+  const toast = document.getElementById('voice-toast'), txt = document.getElementById('voice-toast-text'), mic = document.getElementById('mic-fab');
+  toast.classList.remove('hidden'); mic.classList.add('pulse-ring');
+  txt.textContent = state.lang === 'hi' ? 'सुन रहे हैं: "नवरई धान, ₹60,000"' : state.lang === 'ta' ? 'கேட்கிறது: "நவரை நெல், ₹60,000"' : 'Listening: "Navarai paddy, use ₹60,000"';
+  setTimeout(() => {
+    state.crop = 'Paddy'; state.season = 'Navarai'; state.draw = 60000;
+    addLog('Voice assistant filled crop: Paddy (Navarai), planned drawing ₹60,000', 'sky');
+    toast.classList.add('hidden'); mic.classList.remove('pulse-ring');
+    if (state.step === 3) render(); else { render(); }
+  }, 1300);
+}
+
+// ===================== STEP 4 =====================
+function verifyLiveness() {
+  if (state.liveness) return;
+  const circle = document.getElementById('liveness-circle');
+  document.getElementById('liveness-emoji').textContent = '😉';
+  document.getElementById('liveness-text').textContent = '...';
+  circle.classList.add('pulse-ring');
+  setTimeout(() => {
+    state.liveness = true; circle.classList.remove('pulse-ring');
+    addLog('Liveness check passed; face matched with Aadhaar photo', 'emerald'); render();
+  }, 850);
+}
+function verifyGeo() {
+  state.geotag = true;
+  addLog(state.tenure === 'owner' ? `Field geo-tag 12.7898° N, 79.8902° E inside S.No ${state.surveyKey} boundary` : 'Field geo-tag captured for leased plot (branch to confirm)', 'emerald');
+  render();
+}
+function runCreditChecks() {
+  if (!state.bureauConsent) return;
+  const btn = document.getElementById('btn-credit'); btn.textContent = 'Checking…'; btn.disabled = true;
+  addLog('Credit bureau + duplicate-financing check initiated (consent logged)', 'sky');
+  setTimeout(() => {
+    state.cic = true;
+    const other = state.tenure === 'owner' ? LAND[state.surveyKey].otherLoan : null;
+    state.dedupClear = !other;
+    state.cicScore = other ? 694 : 742;
+    state.pmkisan = true;
+    btn.textContent = I18N[state.lang].runChecks;
+    addLog(`Bureau score ${state.cicScore}; ${other ? 'existing loan found: ' + other : 'no other KCC/PACS loan on this land'}; PM-KISAN active`, other ? 'amber' : 'emerald');
+    render();
+  }, 900);
+}
+
+// ===================== STEP 5 =====================
+function setInsurance(v) {
+  state.insurance = v;
+  addLog(v === 'enrol' ? 'PMFBY enrolment opted' : 'PMFBY opt-out declaration recorded', v === 'enrol' ? 'sky' : 'amber');
+  render();
+}
+function submitApplication() {
+  if (!state.insurance) return;
+  state.submitted = true;
+  state.reasons = sanctionReasons();
+  if (state.reasons.length === 0) {
+    state.sanction = 'auto';
+    addLog(`Rule engine: AUTO-SANCTIONED KCC limit ${inr(computeLimit().y1)} (all checks green, ≤ ₹2 lakh)`, 'emerald');
+  } else {
+    state.sanction = 'pending';
+    addLog(`Rule engine: referred to credit officer — ${state.reasons.length} item(s) need review`, 'amber');
+  }
+  goToStep(6);
+}
+function officerAction(a) {
+  if (state.sanction !== 'pending' && state.sanction !== 'referred') return;
+  if (a === 'sanction') { state.sanction = 'sanctioned'; setTimeout(() => { if (window.innerWidth < 1024) setView('farmer'); }, 400); addLog(`Credit officer SANCTIONED limit ${inr(computeLimit().y1)} after review`, 'emerald'); }
+  if (a === 'refer') { state.sanction = 'referred'; addLog('Field visit scheduled by credit officer', 'amber'); }
+  if (a === 'reject') { state.sanction = 'rejected'; addLog('Application rejected; reasons sent to farmer in chosen language', 'rose'); }
+  render();
+}
+
+// ===================== STEP 7 =====================
+function sendEsignOtp() { state.esignOtpSent = true; addLog('Aadhaar eSign OTP requested (ESP)', 'sky'); render(); setTimeout(() => { const i = document.getElementById('input-esign-otp'); i.scrollIntoView({ block: 'center' }); i.focus(); }, 50); }
+function signWithOtp() {
+  const v = document.getElementById('input-esign-otp').value.trim();
+  const err = document.getElementById('esign-err');
+  if (!/^\d{6}$/.test(v)) { err.classList.remove('hidden'); return; }
+  err.classList.add('hidden');
+  state.signed = true;
+  state.estampId = 'IN-TN' + Math.floor(1e11 + Math.random() * 9e11);
+  addLog(`KCC agreement eSigned (Aadhaar OTP); e-stamp ${state.estampId}`, 'emerald'); render();
+}
+function activateKcc() {
+  if (!state.signed) return;
+  const L = computeLimit();
+  state.disbursed = true; state.disbursedOn = new Date(TODAY); state.loanStatus = 'active';
+  state.kpi.kcc += 1; state.kpi.limitsCr += L.y1 / 1e7;
+  addLog(`KCC limit ${inr(L.y1)} set up in KCC A/c XXXX4471; RuPay KCC card issued`, 'emerald');
+  if (state.insurance === 'enrol') addLog(`PMFBY premium ${inr(L.farmerPrem)} debited; enrolment queued for NCIP upload`, 'sky');
+  goToStep(8);
+}
+
+// ===================== STEP 8 =====================
+function payDealer() {
+  const L = computeLimit(); const amt = 4200;
+  if (L.y1 - state.used < amt || state.loanStatus !== 'active') return;
+  state.used += amt; state.txns.push(`Paid ${inr(amt)} to Sri Murugan Agro Centre (MCC 5261 · agri inputs)`);
+  addLog(`KCC drawal ${inr(amt)} at agri-input dealer — end-use: inputs ✓`, 'emerald'); render();
+}
+function withdrawCash() {
+  const L = computeLimit(); const amt = 6000;
+  if (L.y1 - state.used < amt || state.loanStatus !== 'active') return;
+  state.used += amt; state.txns.push(`Cash ${inr(amt)} via Bank Mitra micro-ATM (labour)`);
+  addLog(`KCC cash drawal ${inr(amt)} — end-use declared: labour wages`, 'sky'); render();
+}
+function repayNow() {
+  if (state.used === 0 || !['active', 'sma', 'npa'].includes(state.loanStatus)) return;
+  const onTime = state.loanStatus === 'active';
+  state.loanStatus = 'repaid';
+  addLog(onTime ? `Repaid by due date via UPI — 3% prompt-repayment incentive earned; limit available again` : 'Overdue repaid via UPI at card rate; account regularised', onTime ? 'emerald' : 'amber');
+  render();
+}
+function reportLoss() {
+  state.lossReported = true;
+  addLog('PMFBY crop-loss intimation logged (within 72 hours) and forwarded to insurer', 'sky'); render();
+}
+function acceptRestructure() {
+  state.restructured = true;
+  addLog('Farmer ACCEPTED rescheduling under natural-calamity norms; account stays Standard', 'sky'); render();
+}
+
+// ===================== PORTAL SIMULATORS =====================
+const WX = {
+  normal: { rain: '42 mm', moist: '68%', ndvi: '0.71', temp: '29°C', pts: '10,62 85,54 160,68 235,48 310,58 385,52 450,55', color: '#10b981', fill: 'rgba(16,185,129,0.18)', dot: 55 },
+  dry:    { rain: '4 mm',  moist: '19%', ndvi: '0.38', temp: '39°C', pts: '10,55 85,60 160,72 235,80 310,88 385,93 450,96', color: '#f59e0b', fill: 'rgba(245,158,11,0.2)', dot: 96 },
+  rain:   { rain: '168 mm', moist: '96%', ndvi: '0.44', temp: '24°C', pts: '10,60 85,55 160,50 235,34 310,24 385,16 450,12', color: '#f43f5e', fill: 'rgba(244,63,94,0.22)', dot: 12 },
+};
+function setWeather(m) {
+  state.weather = m;
+  if (m === 'normal') { state.calamity = false; state.fvTask = null; addLog('Weather normal — no action'); }
+  else {
+    state.fvTask = 'FV-' + Math.floor(1000 + Math.random() * 9000);
+    addLog(`${m === 'dry' ? 'Dry-spell' : 'Excess-rain'} early warning → field verification task ${state.fvTask} created; loan terms unchanged`, 'amber');
+  }
+  render();
+}
+function declareCalamity() {
+  if (state.weather === 'normal') return;
+  state.calamity = true;
+  addLog('District Collector / State notifies natural calamity (crop loss ≥33%) → rescheduling offer sent to affected KCC holders', 'sky');
+  render();
+}
+function simulateDpcSale() {
+  if (state.loanStatus !== 'active' || state.used === 0) { addLog('No active drawn KCC to repay', 'slate'); return; }
+  if (!state.optRepay) { addLog('Crop sold at DPC but farmer has NOT opted into auto-repay — SMS reminder sent instead', 'amber'); return; }
+  state.loanStatus = 'repaid';
+  addLog('TNCSC DPC payment received → auto-repay with standing consent; PRI earned', 'emerald'); render();
+}
+function simulateMissedDue() {
+  if (state.loanStatus !== 'active') { addLog('Needs an active loan to simulate', 'slate'); return; }
+  const D = computeDue();
+  state.loanStatus = D.long ? 'npa' : 'sma';
+  addLog(D.long ? 'Long-duration crop: overdue for one crop season → NPA' : 'Due date missed → SMA; incentive lost, card rate applies', D.long ? 'rose' : 'amber');
+  render();
+}
+function advanceSeason() {
+  if (state.loanStatus !== 'sma') { addLog('Needs an SMA account to simulate', 'slate'); return; }
+  state.loanStatus = 'npa';
+  addLog('Short-duration crop: overdue for two crop seasons → NPA', 'rose'); render();
+}
+
+// ===================== RENDER =====================
+function setSeg(id, on) { const el = document.getElementById(id); if (el) el.classList.toggle('on', on); }
+
+function render(skipDrawInput) {
+  // read text inputs
+  state.name = document.getElementById('input-name').value || 'Farmer';
+  state.mobile = document.getElementById('input-mobile').value;
+  state.farmerId = document.getElementById('input-fid').value.trim();
+  state.tenantAcres = Number(document.getElementById('input-tenant-acres').value) || 0;
+
+  const L = computeLimit(), D = computeDue();
+  if (state.draw > L.y1 && L.y1 > 0) state.draw = L.y1;
+  const T = computeTrust();
+
+  renderDots();
+  document.getElementById('clock').textContent = new Date().toTimeString().slice(0, 5);
+  document.getElementById('agent-banner').classList.toggle('hidden', state.channel !== 'bc');
+  setSeg('ch-self', state.channel === 'self'); setSeg('ch-bc', state.channel === 'bc');
+  ['inputs', 'labour', 'machine', 'other'].forEach(n => setSeg('need-' + n, state.need === n));
+
+  // ---- Step 2
+  const ek = document.getElementById('ekyc-status');
+  ek.textContent = state.ekyc ? 'Verified (UIDAI OTP)' : 'Pending';
+  ek.className = `px-2 py-0.5 rounded-full text-[10px] font-bold border ${state.ekyc ? 'bg-emerald-50 text-emerald-700 border-emerald-200' : 'bg-amber-50 text-amber-700 border-amber-200'}`;
+  document.getElementById('btn-send-otp').disabled = !state.ekycConsent || state.ekyc;
+  document.getElementById('otp-box').classList.toggle('hidden', !state.otpSent || state.ekyc);
+  ['owner', 'tenant', 'share'].forEach(t => setSeg('ten-' + t, state.tenure === t));
+  document.getElementById('owner-section').classList.toggle('hidden', state.tenure !== 'owner');
+  document.getElementById('tenant-section').classList.toggle('hidden', state.tenure === 'owner');
+  const lr = document.getElementById('land-result');
+  if (state.tenure === 'owner' && state.landFetched) {
+    const r = LAND[state.surveyKey], ok = nameMatches();
+    lr.classList.remove('hidden');
+    lr.innerHTML = `<div class="flex justify-between"><span class="text-slate-500">Patta no.</span><b>${r.patta}</b></div>
+      <div class="flex justify-between"><span class="text-slate-500">Owner (record)</span><b>${r.owner}</b></div>
+      <div class="flex justify-between"><span class="text-slate-500">Extent</span><b>${r.ha.toFixed(2)} ha (≈ ${(r.ha / HA_PER_ACRE).toFixed(2)} acres)</b></div>
+      <div class="flex justify-between"><span class="text-slate-500">Adangal: last crop</span><b>${r.lastCrop}</b></div>
+      <div class="${ok ? 'text-emerald-700' : 'text-amber-700'} font-bold pt-1">${ok ? '✓ Name matches land record' : '⚠ Name differs from land record — branch will review'}</div>`;
+  } else lr.classList.add('hidden');
+  const cat = farmerCategory(L.ha);
+  document.getElementById('category-chip').innerHTML = cat ? `<span class="px-2 py-1 rounded-lg bg-sky-50 text-sky-800 border border-sky-200">🏷️ ${cat}</span>` : '';
+  const s2ok = state.ekyc && landOk();
+  document.getElementById('btn-s2').disabled = !s2ok;
+  document.getElementById('s2-hint').textContent = s2ok ? '' : `Needed: ${!state.ekyc ? 'Aadhaar e-KYC' : ''}${!state.ekyc && !landOk() ? ' + ' : ''}${!landOk() ? (state.tenure === 'owner' ? 'fetch land record' : 'lease / LEC document') : ''}`;
+
+  // ---- Step 3
+  const grid = document.getElementById('crop-grid');
+  grid.innerHTML = Object.keys(CROPS).map(k => `<button onclick="setCrop('${k}')" class="seg flex flex-col items-center gap-0.5 ${state.crop === k ? 'on' : ''}"><span class="text-lg">${CROPS[k].emoji}</span><span>${CROPS[k].name[state.lang]}</span></button>`).join('');
+  const sel = document.getElementById('input-season');
+  const seasons = Object.keys(CROPS[state.crop].seasons);
+  sel.innerHTML = seasons.map(s => `<option value="${s}" ${s === state.season ? 'selected' : ''}>${s} (${CROPS[state.crop].seasons[s].dur} mo)</option>`).join('');
+  document.getElementById('input-sow').value = state.sowDate;
+  document.getElementById('due-info').innerHTML = `Harvest ≈ <b>${fmtDate(D.harvest)}</b> · Repay by <b>${fmtDate(D.due)}</b><br><span class="text-[10px] text-slate-500">Harvest + 2 months to sell${D.capped ? ' · capped at 12 months from disbursal' : ''}</span>`;
+  const row = (a, b) => `<div class="flex justify-between py-1"><span class="text-slate-500">${a}</span><b>${b}</b></div>`;
+  document.getElementById('limit-rows').innerHTML = L.ha ? [
+    row(`Scale of Finance ${inr(CROPS[state.crop].sof)}/ha × ${L.ha.toFixed(2)} ha`, inr(L.base)),
+    row('+10% post-harvest / household', inr(L.post)),
+    row('+20% farm asset repairs', inr(L.repair)),
+    row(`+ Crop insurance premium (${(L.premRate * 100).toFixed(1)}%)`, state.insurance === 'optout' ? 'Opted out' : inr(L.ins)),
+  ].join('') : '<div class="py-2 text-slate-400">Verify land to compute your limit</div>';
+  document.getElementById('limit-total').textContent = inr(L.y1);
+  document.getElementById('limit-years').textContent = L.y1 ? 'Grows 10% a year: ' + L.years.map((v, i) => `Y${i + 1} ${inr(v)}`).join(' · ') : '';
+  const flags = [];
+  if (L.y1 > COLLATERAL_FREE) flags.push(`<div class="text-[10px] font-semibold text-amber-800 bg-amber-50 border border-amber-200 rounded-lg px-2 py-1">Above ₹2 lakh: a charge/mortgage on land is needed for the full limit.</div>`);
+  if (L.y1 > MISS_CAP) flags.push(`<div class="text-[10px] font-semibold text-rose-800 bg-rose-50 border border-rose-200 rounded-lg px-2 py-1">Interest support (7% / 4%) applies only up to ₹3 lakh. Use above this is charged at the card rate.</div>`);
+  document.getElementById('limit-flags').innerHTML = flags.join('');
+  const drawMax = Math.max(5000, L.y1);
+  const sl = document.getElementById('slider-draw'); sl.max = drawMax; sl.value = state.draw;
+  if (!skipDrawInput) document.getElementById('input-draw').value = state.draw;
+  document.getElementById('draw-formatted').textContent = inr(state.draw);
+  document.getElementById('draw-limit').textContent = inr(L.y1);
+  const I = interestFor(state.draw, D.days);
+  document.getElementById('interest-preview').innerHTML = `
+    <div class="rounded-xl bg-emerald-50 border border-emerald-200 p-2"><div class="text-[10px] text-emerald-800 font-semibold">Repay by ${fmtDate(D.due)}</div><div class="font-extrabold text-emerald-800">${inr(state.draw + I.i4)}</div><div class="text-[10px] text-emerald-700">Interest ${inr(I.i4)} (4%)</div></div>
+    <div class="rounded-xl bg-rose-50 border border-rose-200 p-2"><div class="text-[10px] text-rose-800 font-semibold">If repaid late</div><div class="font-extrabold text-rose-800">${inr(state.draw + I.iCard)}+</div><div class="text-[10px] text-rose-700">Card rate ${(CARD_RATE * 100).toFixed(2)}%*, incentive lost</div></div>`;
+  document.getElementById('btn-s3').disabled = !(L.y1 > 0 && state.draw >= 5000);
+
+  // ---- Step 4
+  const circle = document.getElementById('liveness-circle');
+  if (state.liveness) {
+    circle.className = 'relative w-24 h-24 rounded-full border-4 border-solid border-emerald-600 bg-emerald-100 flex flex-col items-center justify-center';
+    document.getElementById('liveness-emoji').textContent = '✅';
+    document.getElementById('liveness-text').textContent = 'Verified';
+    document.getElementById('liveness-sub').textContent = 'Liveness passed · face matched with Aadhaar';
+  }
+  const gb = document.getElementById('geo-badge');
+  gb.textContent = state.geotag ? '✓ Inside parcel' : 'Tap';
+  gb.className = `px-2 py-0.5 rounded-full text-[10px] font-bold border ${state.geotag ? 'bg-emerald-50 text-emerald-700 border-emerald-200' : 'bg-amber-50 text-amber-700 border-amber-200'}`;
+  document.getElementById('geo-sub').textContent = state.geotag ? `12.7898° N, 79.8902° E · S.No ${state.tenure === 'owner' ? state.surveyKey : 'leased plot'}` : 'Stand in the field and tap';
+  document.getElementById('btn-credit').disabled = !state.bureauConsent || state.cic;
+  const cr = document.getElementById('credit-results');
+  cr.innerHTML = state.cic ? `
+    <div class="flex justify-between"><span>Credit bureau score</span><b class="${state.cicScore >= 720 ? 'text-emerald-700' : 'text-amber-700'}">${state.cicScore}</b></div>
+    <div class="flex justify-between"><span>Other KCC / PACS loan on land</span><b class="${state.dedupClear ? 'text-emerald-700' : 'text-amber-700'}">${state.dedupClear ? 'None found' : 'Found'}</b></div>
+    ${state.dedupClear ? '' : `<div class="text-[10px] text-amber-800 bg-amber-50 rounded px-2 py-1">${LAND[state.surveyKey].otherLoan}. The branch will adjust your limit or ask for a no-dues certificate.</div>`}
+    <div class="flex justify-between"><span>PM-KISAN</span><b class="text-emerald-700">Active beneficiary</b></div>` : '';
+  document.getElementById('phone-trust').textContent = `${T.score} / 100`;
+  document.getElementById('btn-s4').disabled = !(state.liveness && state.geotag && state.cic);
+
+  // ---- Step 5
+  const insName = state.insurance === 'enrol';
+  document.getElementById('ins-info').innerHTML = `Sum insured ${inr(L.sumInsured)} · Your premium <b>${inr(L.farmerPrem)}</b> (${(L.premRate * 100).toFixed(1)}% for ${CROPS[state.crop].seasons[state.season].pm} crops). Govt pays the rest. Enrol before the season's cut-off date.`;
+  document.querySelectorAll('input[name="ins"]').forEach(r => r.checked = r.value === state.insurance);
+  document.getElementById('ins-warn').classList.toggle('hidden', state.insurance !== 'optout');
+  document.getElementById('btn-s5').disabled = !state.insurance || state.submitted;
+
+  // ---- Step 6 (KFS)
+  const sb = document.getElementById('sanction-banner');
+  const sanctionOk = state.sanction === 'auto' || state.sanction === 'sanctioned';
+  const banners = {
+    none: ['bg-slate-50 border-slate-200 text-slate-700', 'Submit your application to see the offer.'],
+    auto: ['bg-emerald-50 border-emerald-300 text-emerald-900', `✅ Sanctioned instantly: KCC limit ${inr(L.y1)}`],
+    sanctioned: ['bg-emerald-50 border-emerald-300 text-emerald-900', `✅ Sanctioned by credit officer: KCC limit ${inr(L.y1)}`],
+    pending: ['bg-amber-50 border-amber-300 text-amber-900', '⏳ Your application is with the branch credit officer. You will get an SMS shortly.'],
+    referred: ['bg-amber-50 border-amber-300 text-amber-900', '🚶 A bank officer will visit your field. We will call you to fix a time.'],
+    rejected: ['bg-rose-50 border-rose-300 text-rose-900', '✕ We could not approve this application. Reasons have been sent by SMS in your language. You can contact the grievance officer below.'],
+  };
+  sb.className = `rounded-2xl p-3 text-xs font-semibold border ${banners[state.sanction][0]}`;
+  sb.textContent = banners[state.sanction][1];
+  document.getElementById('sanction-demo-hint').classList.toggle('hidden', !['pending', 'referred'].includes(state.sanction));
+  document.getElementById('mic-fab').classList.toggle('hidden', state.step >= 3);
+  const security = L.y1 > COLLATERAL_FREE ? 'Charge / mortgage on land (limit above ₹2 lakh)' : 'No collateral (up to ₹2 lakh)';
+  const kfs = [
+    ['Lender (regulated entity)', 'Kaveri Gramin Bank (fictional demo)'],
+    ['Lending service provider', 'KisanPulse app'],
+    ['Product', 'Kisan Credit Card — revolving, valid 5 years, yearly review'],
+    ['Sanctioned limit (Year 1)', inr(L.y1)],
+    ['Planned use this season', inr(state.draw)],
+    ['Interest rate', '7% p.a. simple, only on amount used'],
+    ['Prompt repayment incentive', `3% p.a. → effective 4% if repaid by ${fmtDate(D.due)}`],
+    ['Total to repay (on time)', `${inr(state.draw + I.i4)} (interest ${inr(I.i4)})`],
+    ['If not repaid by due date', `Card rate ${(CARD_RATE * 100).toFixed(2)}% p.a.* from date of use; incentive lost`],
+    ['Processing / other fees', 'Nil*'],
+    ['Crop insurance (PMFBY, paid to insurer)', state.insurance === 'enrol' ? inr(L.farmerPrem) : 'Opted out by farmer'],
+    ['Annual Percentage Rate (APR)', '7.00% (4.00% with incentive)'],
+    ['Security', security],
+    ['Repayment', `One payment by ${fmtDate(D.due)} (harvest + 2 months)`],
+    ['Cooling-off period', `${COOLING_OFF_DAYS} days* — exit with no penalty`],
+    ['Recovery', 'Only bank staff / agents listed in the app; no coercion'],
+    ['Grievance officer', 'Ms. A. Lakshmi (demo) · 1800-000-0000 · If unresolved in 30 days: RBI Ombudsman, cms.rbi.org.in'],
+  ];
+  document.getElementById('kfs-table').innerHTML = kfs.map(([a, b]) => `<div class="kfs-row"><span>${a}</span><span>${b}</span></div>`).join('');
+  document.getElementById('kfs-read').checked = state.kfsRead;
+  document.getElementById('btn-s6').disabled = !(sanctionOk && state.kfsRead);
+
+  // ---- Step 7
+  document.getElementById('esign-summary').innerHTML = `<div class="flex justify-between"><span class="text-slate-500">KCC limit</span><b>${inr(L.y1)}</b></div><div class="flex justify-between"><span class="text-slate-500">Rate</span><b>7% (4% on time)</b></div><div class="flex justify-between"><span class="text-slate-500">Repay by</span><b>${fmtDate(D.due)}</b></div>`;
+  document.getElementById('btn-esign-otp').classList.toggle('hidden', state.esignOtpSent || state.signed);
+  document.getElementById('esign-otp-box').classList.toggle('hidden', !state.esignOtpSent || state.signed);
+  const ed = document.getElementById('esign-done');
+  ed.classList.toggle('hidden', !state.signed);
+  if (state.signed) ed.innerHTML = `<div class="font-bold">✓ Agreement eSigned with Aadhaar OTP</div><div>e-Stamp certificate: <span class="font-mono">${state.estampId}</span></div><div>Signed copy sent by SMS / DigiLocker</div>`;
+  document.getElementById('btn-s7').disabled = !state.signed || state.disbursed;
+
+  // ---- Step 8
+  renderKcc(L, D);
+  renderPortal(L, D, T);
+}
+
+function renderKcc(L, D) {
+  document.getElementById('kcc-limit').textContent = inr(L.y1);
+  document.getElementById('kcc-used').textContent = inr(state.used);
+  document.getElementById('kcc-avail').textContent = inr(L.y1 - state.used);
+  const st = { none: '', active: 'Status: Active · Standard', repaid: 'Status: Repaid on time ✓ · 3% incentive earned', sma: 'Status: Overdue — card rate applies', npa: 'Status: Overdue (NPA) — please contact your branch' }[state.loanStatus];
+  const cool = state.disbursedOn ? ` · Cooling-off until ${fmtDate(addDays(state.disbursedOn, COOLING_OFF_DAYS))}` : '';
+  document.getElementById('kcc-status').textContent = st + cool;
+  const canUse = state.loanStatus === 'active';
+  document.getElementById('btn-pay-dealer').disabled = !canUse || L.y1 - state.used < 4200;
+  document.getElementById('btn-cash').disabled = !canUse || L.y1 - state.used < 6000;
+  ['btn-pay-dealer', 'btn-cash'].forEach(id => document.getElementById(id).classList.toggle('opacity-40', document.getElementById(id).disabled));
+  document.getElementById('txn-list').innerHTML = state.txns.map(t => `<div>• ${t}</div>`).join('');
+
+  const I = interestFor(state.used, D.days);
+  document.getElementById('repay-info').innerHTML = state.used === 0
+    ? '<div>Nothing to repay yet. Interest is charged only on what you use.</div>'
+    : state.loanStatus === 'repaid' ? '<div class="text-emerald-700 font-bold">✓ Repaid. Your full limit is available for the next season.</div>'
+    : `<div class="flex justify-between"><span>Pay by <b>${fmtDate(D.due)}</b></span><b class="text-emerald-700">${inr(state.used + I.i4)}</b></div>
+       <div class="text-[10px] text-slate-500">After that: ${inr(state.used + I.iCard)}+ at card rate</div>
+       <div class="text-[10px] ${state.optRepay ? 'text-emerald-700' : 'text-slate-500'}">${state.optRepay ? '✓ Auto-repay ON: we will deduct when you sell at DPC / eNAM' : 'Auto-repay is off. Turn it on in Settings to avoid missing the date.'}</div>`;
+  document.getElementById('btn-repay').disabled = state.used === 0 || !['active', 'sma', 'npa'].includes(state.loanStatus);
+
+  // weather banner
+  const wb = document.getElementById('weather-banner');
+  let cls, html;
+  if (state.calamity) { cls = 'bg-sky-50 border-sky-300 text-sky-950'; html = '<b>🏛️ Government has declared a natural calamity in your area.</b><br>See the relief option below.'; }
+  else if (state.weather === 'dry') { cls = 'bg-amber-50 border-amber-300 text-amber-950'; html = '<b>☀️ Dry-spell alert for your area.</b><br>A bank officer will check your field. Your due date stays the same unless the government declares a calamity.'; }
+  else if (state.weather === 'rain') { cls = 'bg-rose-50 border-rose-300 text-rose-950'; html = '<b>🌧️ Heavy-rain alert for your area.</b><br>If your crop is damaged, report it to PMFBY within 72 hours. Your due date stays the same unless the government declares a calamity.'; }
+  else if (state.optSat) { cls = 'bg-emerald-50 border-emerald-300 text-emerald-900'; html = '<b>🌤️ Field monitoring on.</b> Weather normal — repayment on track.'; }
+  else { cls = 'bg-slate-50 border-slate-200 text-slate-700'; html = '🌤️ Weather alerts for your field are off. You can turn them on in Settings.'; }
+  wb.className = `rounded-2xl p-3 border text-[11px] ${cls}`; wb.innerHTML = html;
+
+  const ic = document.getElementById('insurance-card');
+  ic.innerHTML = state.insurance === 'enrol'
+    ? `<div class="flex justify-between items-center"><span class="text-xs font-bold">🛡️ PMFBY cover</span><span class="text-[10px] font-bold text-emerald-700">Enrolled</span></div>
+       <div class="text-[11px] text-slate-600">Sum insured ${inr(L.sumInsured)} · Premium paid ${inr(L.farmerPrem)}</div>
+       ${state.weather !== 'normal' ? (state.lossReported ? '<div class="text-[11px] font-bold text-sky-700">✓ Crop-loss report sent to insurer. Track claim status here.</div>' : '<button onclick="reportLoss()" class="w-full py-2 rounded-xl bg-rose-600 text-white text-xs font-bold">Report crop loss (within 72 hours)</button>') : ''}`
+    : `<div class="text-xs font-bold">🛡️ Crop insurance</div><div class="text-[11px] text-amber-700">You opted out of PMFBY this season. Crop loss is not covered.</div>`;
+
+  const rc = document.getElementById('relief-card');
+  rc.classList.toggle('hidden', !state.calamity || state.loanStatus === 'repaid');
+  if (state.calamity) {
+    rc.innerHTML = state.restructured
+      ? `<b>✓ Repayment rescheduled.</b> New due date: <b>${fmtDate(D.due)}</b>. Interest support continues on the rescheduled amount for the first year, and the 3% incentive still applies if you pay by the new date.`
+      : `<b>Relief option:</b> Because of the notified calamity, you can move your repayment by 12 months* to <b>${fmtDate(addMonths(D.due, 12))}</b>. Interest support continues for the first year, and your record stays clean.
+         <button onclick="acceptRestructure()" class="w-full py-2 rounded-xl bg-sky-700 text-white text-xs font-bold">I accept rescheduling</button>`;
+  }
+
+  // timeline
+  const today = TODAY;
+  const steps = [
+    { k: 'Sowing', d: D.sow }, { k: 'Growing', d: addDays(D.sow, 30) }, { k: 'Harvest', d: D.harvest }, { k: 'Repay', d: D.due },
+  ];
+  document.getElementById('timeline').innerHTML = `<div class="absolute left-4 right-4 top-3 h-0.5 bg-slate-200"></div>` + steps.map((s, i) => {
+    const done = (i < 3 && today >= s.d) || (i === 3 && state.loanStatus === 'repaid');
+    const late = i === 3 && ['sma', 'npa'].includes(state.loanStatus);
+    const bg = late ? 'bg-rose-500 text-white' : done ? 'bg-emerald-600 text-white' : 'bg-slate-200 text-slate-600';
+    return `<div class="flex flex-col items-center z-10"><span class="w-6 h-6 rounded-full ${bg} text-[10px] flex items-center justify-center font-bold">${done ? '✓' : i === 3 ? '₹' : i + 1}</span><span class="text-[9px] font-bold text-slate-700 mt-1">${s.k}</span><span class="text-[8px] text-slate-400">${s.d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short' })}</span></div>`;
+  }).join('');
+}
+
+function chip(ok, text, kind) {
+  const cls = kind || (ok === true ? 'chip-ok' : ok === false ? 'chip-off' : 'chip-warn');
+  return `<span class="chip ${cls}">${text}</span>`;
+}
+
+function renderPortal(L, D, T) {
+  // KPIs
+  document.getElementById('kpi-kcc').textContent = state.kpi.kcc.toLocaleString('en-IN');
+  document.getElementById('kpi-limits').textContent = `₹${state.kpi.limitsCr.toFixed(2)} Cr`;
+  const outCr = state.kpi.outCr + (state.loanStatus === 'repaid' ? 0 : state.used / 1e7);
+  document.getElementById('kpi-out').textContent = `Outstanding ₹${outCr.toFixed(2)} Cr`;
+  document.getElementById('kpi-sma').textContent = ['sma', 'npa'].includes(state.loanStatus) ? '3.2%' : '3.1%';
+
+  const pill = document.getElementById('portal-weather-pill');
+  const pw = { normal: ['🌤️ Weather: Normal', 'bg-emerald-500/15 text-emerald-300 border border-emerald-500/30'], dry: ['☀️ Early warning: Dry spell', 'bg-amber-500/20 text-amber-300 border border-amber-500/40'], rain: ['🌧️ Early warning: Excess rain', 'bg-rose-500/20 text-rose-300 border border-rose-500/40'] }[state.weather];
+  pill.textContent = state.calamity ? '🏛️ Calamity notified' : pw[0];
+  pill.className = 'px-3 py-1 rounded-full text-xs font-semibold ' + (state.calamity ? 'bg-sky-500/20 text-sky-300 border border-sky-500/40' : pw[1]);
+
+  // application card
+  document.getElementById('be-name').textContent = state.name;
+  const chEl = document.getElementById('be-channel');
+  chEl.textContent = state.channel === 'bc' ? 'Bank Mitra BC-TN-0412' : 'Self-service';
+  chEl.className = `ml-1 text-[10px] font-semibold px-2 py-0.5 rounded-full ${state.channel === 'bc' ? 'bg-amber-500/20 text-amber-300' : 'bg-slate-800 text-slate-300'}`;
+  document.getElementById('be-cat').textContent = farmerCategory(L.ha) || '–';
+  document.getElementById('be-land').textContent = state.tenure === 'owner' ? (state.landFetched ? `S.No ${state.surveyKey} · ${L.ha.toFixed(2)} ha` : 'Not verified') : `${state.tenure === 'tenant' ? 'Tenant' : 'Sharecropper'} · ${L.ha.toFixed(2)} ha`;
+  document.getElementById('be-crop').textContent = `${state.crop} · ${state.season}`;
+  document.getElementById('be-limit').textContent = L.y1 ? `${inr(L.y1)} / ${inr(state.draw)}` : '–';
+
+  const statusMap = {
+    draft: ['Draft', 'bg-slate-800 text-slate-300 border border-slate-700'],
+    pending: ['Pending officer review', 'bg-amber-500/20 text-amber-300 border border-amber-500/40'],
+    referred: ['Field visit scheduled', 'bg-amber-500/20 text-amber-300 border border-amber-500/40'],
+    rejected: ['Rejected', 'bg-rose-500/20 text-rose-300 border border-rose-500/40'],
+    sanctioned: ['Sanctioned', 'bg-sky-500/20 text-sky-300 border border-sky-500/40'],
+    active: ['KCC active · Standard', 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/40'],
+    repaid: ['Repaid · PRI earned', 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/40'],
+    sma: ['Overdue · SMA', 'bg-amber-500/20 text-amber-300 border border-amber-500/40'],
+    npa: ['NPA', 'bg-rose-500/20 text-rose-300 border border-rose-500/40'],
+  };
+  let sk = 'draft';
+  if (state.loanStatus !== 'none') sk = state.loanStatus;
+  else if (state.sanction === 'auto' || state.sanction === 'sanctioned') sk = 'sanctioned';
+  else if (['pending', 'referred', 'rejected'].includes(state.sanction)) sk = state.sanction;
+  const be = document.getElementById('be-status');
+  be.textContent = statusMap[sk][0] + (state.restructured ? ' (rescheduled)' : '');
+  be.className = 'px-2.5 py-1 rounded-full text-xs font-bold ' + statusMap[sk][1];
+
+  const optCount = [state.optSat, state.optRepay, state.optAA].filter(Boolean).length;
+  document.getElementById('be-chips').innerHTML = [
+    chip(state.ekyc, state.ekyc ? 'Aadhaar e-KYC ✓' : 'Aadhaar: pending'),
+    chip(state.tenure === 'owner' ? (state.landFetched ? true : false) : (state.leaseDoc ? null : false), state.tenure === 'owner' ? (state.landFetched ? 'Patta/Chitta ✓' : 'Land: unverified') : (state.leaseDoc ? 'Lease doc: verify' : 'Lease doc: missing')),
+    state.tenure === 'owner' && state.landFetched ? chip(nameMatches() ? true : null, nameMatches() ? 'Name match ✓' : 'Name mismatch') : '',
+    chip(state.liveness, state.liveness ? 'Liveness ✓' : 'Liveness: pending'),
+    chip(state.geotag, state.geotag ? 'Geo-tag ✓' : 'Geo-tag: pending'),
+    chip(state.cic ? (state.cicScore >= 700 ? true : null) : false, state.cic ? `Bureau ${state.cicScore}` : 'Bureau: not run'),
+    chip(state.cic ? (state.dedupClear ? true : null) : false, state.cic ? (state.dedupClear ? 'No duplicate loan ✓' : 'Duplicate loan found') : 'Dedup: not run'),
+    chip(state.farmerId ? true : false, state.farmerId ? 'AgriStack ID ✓' : 'AgriStack ID: none'),
+    chip(optCount ? true : false, `Optional consents: ${optCount}/3`),
+    chip(state.insurance ? (state.insurance === 'enrol' ? true : null) : false, state.insurance ? (state.insurance === 'enrol' ? 'PMFBY enrolled' : 'PMFBY opt-out') : 'Insurance: not chosen'),
+    chip(state.kfsRead, state.kfsRead ? 'KFS acknowledged ✓' : 'KFS: pending'),
+    chip(state.signed, state.signed ? 'eSign + e-stamp ✓' : 'eSign: pending'),
+  ].join('');
+
+  // decision
+  const reasons = state.submitted ? state.reasons : sanctionReasons();
+  const dec = document.getElementById('be-decision');
+  const decMap = { none: ['Not submitted — live pre-check', 'text-slate-400'], auto: ['AUTO-SANCTIONED', 'text-emerald-400'], pending: ['NEEDS OFFICER REVIEW', 'text-amber-300'], sanctioned: ['SANCTIONED BY OFFICER', 'text-emerald-400'], referred: ['FIELD VISIT', 'text-amber-300'], rejected: ['REJECTED', 'text-rose-400'] }[state.sanction];
+  dec.textContent = decMap[0]; dec.className = 'text-[11px] font-bold ' + decMap[1];
+  document.getElementById('be-reasons').innerHTML = reasons.length ? reasons.map(r => `<li>${r}</li>`).join('') : '<li class="text-emerald-400">All auto-sanction rules met (KYC, land, geo-tag, bureau ≥700, no duplicate loan, limit ≤ ₹2 lakh)</li>';
+  const canAct = state.sanction === 'pending' || state.sanction === 'referred';
+  ['off-sanction', 'off-refer', 'off-reject'].forEach(id => document.getElementById(id).disabled = !canAct);
+
+  // gauge
+  const arc = document.getElementById('gauge-arc');
+  arc.setAttribute('stroke-dashoffset', (251.3 - 251.3 * T.score / 100).toFixed(1));
+  const col = T.score >= 72 ? '#10b981' : T.score >= 50 ? '#f59e0b' : '#f43f5e';
+  arc.setAttribute('stroke', col);
+  document.getElementById('gauge-score').textContent = T.score;
+  const gl = document.getElementById('gauge-label');
+  gl.textContent = T.score >= 72 ? 'LOW RISK' : T.score >= 50 ? 'MODERATE' : 'HIGH / INCOMPLETE';
+  gl.style.color = col;
+  document.getElementById('score-parts').innerHTML = T.parts.map(p => {
+    const pct = p.max ? Math.max(0, p.pts / p.max * 100) : 100;
+    return `<div><div class="flex justify-between text-[10px]"><span class="text-slate-400">${p.label}</span><span class="${p.pts < 0 ? 'text-rose-400' : 'text-slate-300'} font-semibold">${p.pts}${p.max ? '/' + p.max : ''}</span></div>
+      <div class="h-1.5 bg-slate-800 rounded-full mt-0.5"><div class="h-1.5 rounded-full ${p.pts < 0 ? 'bg-rose-500' : 'bg-emerald-500'}" style="width:${pct}%"></div></div></div>`;
+  }).join('');
+
+  // limit table
+  const r2 = (a, b, c = 'text-slate-200') => `<div class="flex justify-between border-b border-slate-800/70 pb-1"><span class="text-slate-400">${a}</span><span class="${c} font-semibold">${b}</span></div>`;
+  document.getElementById('be-limit-table').innerHTML = L.ha ? [
+    r2('Area financed', `${L.ha.toFixed(2)} ha`),
+    r2(`SoF ${state.crop} (${state.season})`, `${inr(CROPS[state.crop].sof)}/ha`),
+    r2('Crop cost (SoF × area)', inr(L.base)),
+    r2('+10% post-harvest / household', inr(L.post)),
+    r2('+20% repairs & maintenance', inr(L.repair)),
+    r2('+ Crop insurance premium', state.insurance === 'optout' ? 'Opt-out' : inr(L.ins)),
+    r2('Year-1 limit', inr(L.y1), 'text-emerald-400'),
+    r2('Year-5 limit (10% p.a. step-up)', inr(L.years[4])),
+    r2('Security', L.y1 > COLLATERAL_FREE ? 'Charge on land required' : 'Collateral-free', L.y1 > COLLATERAL_FREE ? 'text-amber-300' : 'text-emerald-400'),
+    r2('Interest subvention eligible', inr(Math.min(L.y1, MISS_CAP))),
+  ].join('') : '<div class="text-slate-500">Waiting for verified land area…</div>';
+
+  // reporting
+  const rep = (t, s, ok) => `<div class="rounded-xl bg-slate-950/60 border border-slate-800 p-2.5"><div class="font-bold text-slate-200">${t}</div><div class="mt-1 ${ok ? 'text-emerald-400' : 'text-slate-400'}">${s}</div></div>`;
+  document.getElementById('be-reporting').innerHTML = [
+    rep('MISS claim · Kisan Rin Portal', state.disbursed ? `Crop sown reported: ${state.crop}, ${state.season}, ${L.ha.toFixed(2)} ha · ${state.loanStatus === 'repaid' ? 'PRI claim eligible' : '1.5% IS claim accruing'}` : 'Reported after disbursal', state.disbursed),
+    rep('PMFBY · NCIP portal', state.insurance === 'enrol' ? (state.disbursed ? `Enrolment queued · premium ${inr(L.farmerPrem)}${state.lossReported ? ' · loss intimation logged' : ''}` : 'Will upload before cut-off') : state.insurance === 'optout' ? 'Opt-out declaration on file' : 'Awaiting choice', state.insurance === 'enrol' && state.disbursed),
+    rep('Priority sector tagging', L.ha ? `Agriculture · ${farmerCategory(L.ha)}${state.tenure !== 'owner' ? ' · tenant' : ''}` : '–', !!L.ha),
+  ].join('');
+
+  // monitoring
+  const w = WX[state.weather];
+  document.getElementById('wx-rain').textContent = w.rain;
+  document.getElementById('wx-moist').textContent = w.moist;
+  document.getElementById('wx-ndvi').textContent = w.ndvi;
+  document.getElementById('wx-temp').textContent = w.temp;
+  document.getElementById('chart-line').setAttribute('points', w.pts);
+  document.getElementById('chart-line').setAttribute('stroke', w.color);
+  document.getElementById('chart-area').setAttribute('points', `10,100 ${w.pts} 450,100`);
+  document.getElementById('chart-area').setAttribute('fill', w.fill);
+  document.getElementById('chart-dot').setAttribute('cy', w.dot);
+  document.getElementById('chart-dot').setAttribute('fill', w.color);
+  document.getElementById('mon-source').textContent = state.optSat ? 'Field-level satellite (farmer consent ✓) + IMD block rainfall' : 'Block-level weather only — farmer has not consented to field-level satellite';
+  const ms = document.getElementById('mon-status');
+  if (state.calamity) { ms.className = 'mt-2 text-[11px] rounded-lg px-3 py-2 border border-sky-500/40 bg-sky-500/10 text-sky-200'; ms.innerHTML = `Calamity notified. Rescheduling offered to farmer: ${state.restructured ? '<b>accepted</b> — new due date ' + fmtDate(D.due) + ', account Standard (restructured), interest subvention on restructured amount for year 1.' : '<b>awaiting farmer acceptance</b>.'}`; }
+  else if (state.weather !== 'normal') { ms.className = 'mt-2 text-[11px] rounded-lg px-3 py-2 border border-amber-500/40 bg-amber-500/10 text-amber-200'; ms.innerHTML = `Early warning → field verification task <b>${state.fvTask}</b> assigned to field officer. Loan terms unchanged until a state/district calamity notification.`; }
+  else { ms.className = 'mt-2 text-[11px] rounded-lg px-3 py-2 border border-slate-800 bg-slate-950/60 text-slate-400'; ms.textContent = 'No alerts. Crop condition normal.'; }
+  ['normal', 'dry', 'rain'].forEach(m => document.getElementById('sim-' + m).classList.toggle('ring-2', state.weather === m));
+  document.getElementById('sim-calamity').disabled = state.weather === 'normal' || state.calamity;
+
+  // lifecycle buttons
+  document.getElementById('lc-dpc').disabled = state.loanStatus !== 'active';
+  document.getElementById('lc-miss').disabled = state.loanStatus !== 'active' || state.restructured;
+  document.getElementById('lc-season').disabled = state.loanStatus !== 'sma';
+
+  renderAnalytics();
+
+  // asset classification
+  const ab = document.getElementById('asset-box');
+  const dpdMap = { none: '–', active: '0', repaid: '0', sma: '1–60 (illustrative)', npa: 'Beyond crop-season limit' };
+  const classMap = { none: 'Not disbursed', active: state.restructured ? 'Standard (restructured — calamity)' : 'Standard', repaid: 'Standard — closed for season', sma: 'SMA (overdue, within 1 crop season)', npa: 'NPA' };
+  const colr = { none: 'text-slate-400', active: 'text-emerald-400', repaid: 'text-emerald-400', sma: 'text-amber-300', npa: 'text-rose-400' }[state.loanStatus];
+  ab.innerHTML = `
+    <div class="flex justify-between"><span class="text-slate-400">Classification</span><b class="${colr}">${classMap[state.loanStatus]}</b></div>
+    <div class="flex justify-between"><span class="text-slate-400">Due date</span><b class="text-slate-200">${fmtDate(D.due)}</b></div>
+    <div class="flex justify-between"><span class="text-slate-400">Days past due</span><b class="text-slate-200">${dpdMap[state.loanStatus]}</b></div>
+    <div class="flex justify-between"><span class="text-slate-400">Crop duration type</span><b class="text-slate-200">${D.long ? 'Long-duration (≥12 months)' : 'Short-duration'}</b></div>
+    <div class="flex justify-between"><span class="text-slate-400">Drawn / end-use</span><b class="text-slate-200">${inr(state.used)} · ${state.txns.length} txn(s) tagged</b></div>
+    <div class="text-[10px] text-slate-500 pt-1 border-t border-slate-800">NPA rule: short-duration crop overdue for 2 crop seasons; long-duration crop overdue for 1 crop season. Rescheduling only under a calamity notification, with the farmer's consent — not from a satellite trigger alone.</div>`;
+}
+
+
+// ===================== PORTFOLIO ANALYTICS (illustrative branch data) =====================
+const VILLAGES = [
+  { v: 'Walajabad',   kcc: 312, out: 1.62, od: 2.4, rainfed: 35, low: 20, ins: 78 },
+  { v: 'Thenneri',    kcc: 268, out: 1.31, od: 3.1, rainfed: 55, low: 15, ins: 64 },
+  { v: 'Ayyampettai', kcc: 221, out: 1.05, od: 4.6, rainfed: 70, low: 10, ins: 58 },
+  { v: 'Uthiramerur', kcc: 259, out: 1.24, od: 2.2, rainfed: 25, low: 45, ins: 81 },
+  { v: 'Magaral',     kcc: 224, out: 0.90, od: 3.8, rainfed: 60, low: 30, ins: 61 },
+];
+const CROP_EXPOSURE = [
+  { c: 'Paddy', out: 3.30, od: 2.6 }, { c: 'Groundnut', out: 0.95, od: 3.4 }, { c: 'Sugarcane', out: 0.88, od: 4.1 },
+  { c: 'Banana', out: 0.41, od: 2.0 }, { c: 'Black gram', out: 0.34, od: 3.9 }, { c: 'Millets', out: 0.24, od: 1.8 },
+];
+const MATURITY = [0.62, 1.48, 0.94, 0.31, 0.22, 0.18, 0.15, 0.21, 0.36, 0.52, 0.67, 0.46];
+const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const ENDUSE = [
+  { k: 'Seeds, fertiliser & pesticide (dealers)', p: 54 },
+  { k: 'Labour wages (cash)', p: 26 },
+  { k: 'Machinery hire', p: 11 },
+  { k: 'Unclassified cash / other', p: 9 },
+];
+const STATUS = {
+  ok:   { label: 'Normal',   cls: 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30', icon: '●' },
+  watch:{ label: 'Watch',    cls: 'bg-amber-500/15 text-amber-300 border-amber-500/35', icon: '▲' },
+  high: { label: 'High risk',cls: 'bg-rose-500/15 text-rose-300 border-rose-500/35', icon: '■' },
+};
+let portalTab = 'app';
+function setPortalTab(t) {
+  portalTab = t;
+  document.getElementById('tab-app').classList.toggle('hidden', t !== 'app');
+  document.getElementById('tab-port').classList.toggle('hidden', t !== 'port');
+  ['app', 'port'].forEach(k => document.getElementById('ptab-' + k).className =
+    `px-3 py-1.5 rounded-lg text-xs font-semibold transition ${k === t ? 'bg-emerald-600 text-white' : 'text-slate-400 hover:text-white'}`);
+}
+function villageShare(v) {
+  // share of a village's book exposed under the current alert
+  if (state.weather === 'dry') return v.rainfed;
+  if (state.weather === 'rain') return v.low;
+  return 0;
+}
+function villageStatus(v) {
+  const sh = villageShare(v);
+  if (state.weather === 'normal') return v.od >= 4 ? 'watch' : 'ok';
+  if (sh >= (state.weather === 'dry' ? 55 : 30)) return 'high';
+  if (sh >= 25 || v.od >= 4) return 'watch';
+  return 'ok';
+}
+function renderAnalytics() {
+  const totOut = VILLAGES.reduce((a, v) => a + v.out, 0);
+  const insPct = VILLAGES.reduce((a, v) => a + v.out * v.ins, 0) / totOut;
+  document.getElementById('kpi-ins').textContent = Math.round(insPct) + '%';
+
+  // risk index
+  let idx = 18, label = 'Low', col = 'text-emerald-400';
+  if (state.weather === 'dry') { idx = 46; label = 'Elevated'; col = 'text-amber-300'; }
+  if (state.weather === 'rain') { idx = 41; label = 'Elevated'; col = 'text-amber-300'; }
+  if (state.calamity) { idx = 68; label = 'High'; col = 'text-rose-400'; }
+  const kr = document.getElementById('kpi-risk');
+  kr.textContent = `${label} (${idx})`; kr.className = 'text-2xl font-bold mt-1 ' + col;
+  document.getElementById('kpi-risk-sub').textContent = state.weather === 'normal' ? 'Weather normal · Feb maturity peak' : state.calamity ? 'Calamity notified · relief cases' : 'Weather alert on rain-fed / low-lying farms';
+
+  // village table
+  document.getElementById('village-note').textContent = state.weather === 'dry' ? 'Dry-spell alert: villages with more rain-fed land are most exposed.' : state.weather === 'rain' ? 'Excess-rain alert: villages with more low-lying land are most exposed.' : 'No weather alert. Status reflects overdue levels only.';
+  document.getElementById('village-table').innerHTML = VILLAGES.map(v => {
+    const st = STATUS[villageStatus(v)];
+    return `<tr class="border-b border-slate-800/60" title="${v.v}: ${v.kcc} KCCs, ₹${v.out.toFixed(2)} Cr outstanding, ${v.od}% overdue, ${v.rainfed}% rain-fed, ${v.low}% low-lying, ${v.ins}% insured">
+      <td class="py-1.5 text-slate-200 font-semibold">${v.v}</td><td class="text-right text-slate-300">${v.kcc}</td><td class="text-right text-slate-300">₹${v.out.toFixed(2)} Cr</td>
+      <td class="text-right ${v.od >= 4 ? 'text-amber-300' : 'text-slate-300'}">${v.od}%</td><td class="text-right text-slate-300">${v.rainfed}%</td><td class="text-right text-slate-300">${v.ins}%</td>
+      <td class="text-right pr-1"><span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded border text-[10px] font-semibold ${st.cls}">${st.icon} ${st.label}</span></td></tr>`;
+  }).join('');
+
+  // stress test
+  const sb = document.getElementById('stress-box');
+  if (state.weather === 'normal') {
+    sb.innerHTML = `<div class="rounded-xl border border-slate-800 bg-slate-950/60 p-3 text-[11px] text-slate-400">No active alert. Trigger a dry-spell or excess-rain alert to see how much of the book is exposed and how much is covered by crop insurance.</div>
+      <div class="grid grid-cols-2 gap-2 text-[11px]">
+        <div class="rounded-xl border border-slate-800 bg-slate-950/60 p-2.5"><div class="text-slate-500">Rain-fed share of book</div><div class="text-lg font-bold text-white">${Math.round(VILLAGES.reduce((a, v) => a + v.out * v.rainfed, 0) / totOut)}%</div></div>
+        <div class="rounded-xl border border-slate-800 bg-slate-950/60 p-2.5"><div class="text-slate-500">Uninsured outstanding</div><div class="text-lg font-bold text-white">₹${(totOut * (1 - insPct / 100)).toFixed(2)} Cr</div></div>
+      </div>`;
+  } else {
+    let kcc = 0, out = 0, insured = 0;
+    VILLAGES.forEach(v => { const sh = villageShare(v) / 100; kcc += v.kcc * sh; out += v.out * sh; insured += v.out * sh * v.ins / 100; });
+    const unins = out - insured;
+    const insW = out ? insured / out * 100 : 0;
+    sb.innerHTML = `
+      <div class="grid grid-cols-2 gap-2 text-[11px]">
+        <div class="rounded-xl border border-slate-800 bg-slate-950/60 p-2.5"><div class="text-slate-500">KCCs exposed</div><div class="text-lg font-bold text-white">${Math.round(kcc)}</div></div>
+        <div class="rounded-xl border border-slate-800 bg-slate-950/60 p-2.5"><div class="text-slate-500">Outstanding exposed</div><div class="text-lg font-bold text-white">₹${out.toFixed(2)} Cr</div></div>
+      </div>
+      <div>
+        <div class="flex h-4 rounded overflow-hidden gap-[2px]" title="Insured ₹${insured.toFixed(2)} Cr · Uninsured ₹${unins.toFixed(2)} Cr">
+          <div class="bg-emerald-500 rounded-l" style="width:${insW}%"></div><div class="bg-rose-500 rounded-r" style="width:${100 - insW}%"></div>
+        </div>
+        <div class="flex justify-between text-[10px] mt-1"><span class="text-slate-300">● Insured (PMFBY) ₹${insured.toFixed(2)} Cr</span><span class="text-slate-300">■ Uninsured ₹${unins.toFixed(2)} Cr</span></div>
+      </div>
+      <div class="text-[11px] text-slate-300 rounded-xl border border-slate-800 bg-slate-950/60 p-2.5"><b class="text-white">Action:</b> Prioritise field visits in ${VILLAGES.filter(v => villageStatus(v) === 'high').map(v => v.v).join(', ') || 'watch-list villages'}. ${state.weather === 'dry' ? 'Remind insured farmers about loss reporting and prepare data for the district crop-loss assessment.' : 'Remind insured farmers to report loss within 72 hours and flag low-lying plots on the watch list.'} Uninsured exposure needs closer watch.</div>`;
+  }
+
+  // crop exposure bars
+  const maxC = Math.max(...CROP_EXPOSURE.map(c => c.out));
+  document.getElementById('crop-bars').innerHTML = CROP_EXPOSURE.map(c => `
+    <div title="${c.c}: ₹${c.out.toFixed(2)} Cr outstanding (${(c.out / totOut * 100).toFixed(0)}% of book), ${c.od}% overdue">
+      <div class="flex justify-between text-[11px]"><span class="text-slate-300">${c.c}</span><span class="text-slate-200 font-semibold">₹${c.out.toFixed(2)} Cr <span class="text-slate-500 font-normal">· ${(c.out / totOut * 100).toFixed(0)}% · OD ${c.od}%</span></span></div>
+      <div class="h-2 bg-slate-800 rounded mt-1"><div class="h-2 bg-emerald-500 rounded" style="width:${c.out / maxC * 100}%"></div></div>
+    </div>`).join('') + `<div class="text-[10px] text-amber-300 pt-1">▲ Paddy is ${(CROP_EXPOSURE[0].out / totOut * 100).toFixed(0)}% of the book: one crop failure affects over half the portfolio.</div>`;
+
+  // maturity chart
+  const maxM = Math.max(...MATURITY);
+  let dueMonth = -1;
+  if (state.disbursed) { const D = computeDue(); if (D.due.getFullYear() === 2027) dueMonth = D.due.getMonth(); }
+  document.getElementById('maturity-chart').innerHTML = MATURITY.map((m, i) => {
+    const hot = m > 0.9;
+    return `<div class="flex-1 h-full flex flex-col justify-end items-center group relative" title="${MONTHS[i]} 2027: ₹${m.toFixed(2)} Cr due${hot ? ' — concentration' : ''}${i === dueMonth ? ' · includes this applicant' : ''}">
+      ${hot ? `<span class="text-[9px] text-slate-200 font-semibold mb-0.5">${m.toFixed(2)}</span>` : ''}
+      <div class="w-full rounded-t ${hot ? 'bg-amber-400' : 'bg-emerald-600'} ${i === dueMonth ? 'ring-2 ring-sky-400' : ''}" style="height:${m / maxM * 100}%"></div></div>`;
+  }).join('');
+  document.getElementById('maturity-labels').innerHTML = MONTHS.map((m, i) => `<div class="flex-1 text-center text-[9px] ${i === dueMonth ? 'text-sky-300 font-bold' : 'text-slate-500'}">${m}</div>`).join('');
+
+  // asset quality
+  const extra = ['sma', 'npa'].includes(state.loanStatus) ? 0.1 : 0;
+  const AQ = [
+    { k: 'Standard', p: 95.5 - extra, cls: 'bg-emerald-500', icon: '●' },
+    { k: 'SMA-0', p: 1.6 + (state.loanStatus === 'sma' ? extra : 0), cls: 'bg-amber-300', icon: '▲' },
+    { k: 'SMA-1', p: 0.9, cls: 'bg-amber-500', icon: '▲' },
+    { k: 'SMA-2', p: 0.6, cls: 'bg-orange-500', icon: '◆' },
+    { k: 'NPA', p: 1.4 + (state.loanStatus === 'npa' ? extra : 0), cls: 'bg-rose-500', icon: '■' },
+  ];
+  document.getElementById('aq-bar').innerHTML = AQ.map(a => `<div class="${a.cls}" style="width:${a.p}%" title="${a.k}: ${a.p.toFixed(1)}%"></div>`).join('');
+  document.getElementById('aq-legend').innerHTML = AQ.map(a => `<div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm ${a.cls}"></span><span class="text-slate-400">${a.k}</span><b class="text-slate-200">${a.p.toFixed(1)}%</b></div>`).join('');
+
+  // end-use
+  document.getElementById('enduse-bars').innerHTML = ENDUSE.map(e => `
+    <div title="${e.k}: ${e.p}% of drawals">
+      <div class="flex justify-between text-[11px]"><span class="text-slate-300">${e.k}</span><span class="text-slate-200 font-semibold">${e.p}%</span></div>
+      <div class="h-2 bg-slate-800 rounded mt-1"><div class="h-2 bg-emerald-500 rounded" style="width:${e.p}%"></div></div>
+    </div>`).join('');
+}
+
+// ===================== READ ALOUD =====================
+function speakCurrentScreen() {
+  const L = computeLimit(), D = computeDue(), I = interestFor(state.draw, D.days);
+  const msgs = {
+    en: {
+      1: 'Welcome to KisanPulse. Get a Kisan Credit Card at 7 percent interest, only 4 percent if you repay on time. No collateral up to 2 lakh rupees.',
+      2: 'Verify your Aadhaar with OTP and fetch your land record using your survey number.',
+      3: `Your KCC limit is ${Math.round(L.y1)} rupees. Repay by ${fmtDate(D.due)} to pay only 4 percent interest.`,
+      4: 'Blink to verify your face, tag your field location, and allow the credit check.',
+      5: 'These choices are optional. Your loan does not depend on them. Choose whether to take crop insurance.',
+      6: `Key facts. Limit ${Math.round(L.y1)} rupees. Interest 7 percent, 4 percent if repaid by ${fmtDate(D.due)}. If you use ${state.draw} rupees and repay on time, you pay ${Math.round(state.draw + I.i4)} rupees. No processing fee. You can cancel within ${COOLING_OFF_DAYS} days.`,
+      7: 'Sign the agreement with the OTP sent to your Aadhaar-linked mobile.',
+      8: state.weather === 'normal' ? 'Your Kisan Credit Card is active. Repay on time to keep the 4 percent rate.' : 'Weather alert in your area. Your due date stays the same unless the government declares a calamity.',
+    },
+    hi: {
+      1: 'किसानपल्स में आपका स्वागत है। 7 प्रतिशत ब्याज पर किसान क्रेडिट कार्ड, समय पर चुकाने पर केवल 4 प्रतिशत। 2 लाख रुपये तक कोई गिरवी नहीं।',
+      2: 'OTP से अपना आधार सत्यापित करें और सर्वे नंबर से अपना ज़मीन रिकॉर्ड लाएं।',
+      3: `आपकी KCC सीमा ${Math.round(L.y1)} रुपये है। केवल 4 प्रतिशत ब्याज के लिए ${fmtDate(D.due)} तक चुकाएं।`,
+      4: 'पहचान के लिए पलक झपकाएं, खेत की लोकेशन दर्ज करें और क्रेडिट जांच की अनुमति दें।',
+      5: 'ये विकल्प वैकल्पिक हैं। आपका ऋण इन पर निर्भर नहीं है। फसल बीमा लेना है या नहीं, चुनें।',
+      6: `मुख्य तथ्य। सीमा ${Math.round(L.y1)} रुपये। ब्याज 7 प्रतिशत, समय पर चुकाने पर 4 प्रतिशत। कोई प्रोसेसिंग शुल्क नहीं। ${COOLING_OFF_DAYS} दिन में रद्द कर सकते हैं।`,
+      7: 'अपने आधार से जुड़े मोबाइल पर आए OTP से समझौते पर हस्ताक्षर करें।',
+      8: 'आपका किसान क्रेडिट कार्ड चालू है। 4 प्रतिशत दर के लिए समय पर चुकाएं।',
+    },
+    ta: {
+      1: 'கிசான்பல்ஸுக்கு வரவேற்கிறோம். 7 சதவீத வட்டியில் கிசான் கடன் அட்டை, சரியான நேரத்தில் செலுத்தினால் 4 சதவீதம் மட்டுமே. 2 லட்சம் ரூபாய் வரை அடமானம் தேவையில்லை.',
+      2: 'OTP மூலம் உங்கள் ஆதாரைச் சரிபார்த்து, சர்வே எண்ணைக் கொண்டு நிலப் பதிவைப் பெறவும்.',
+      3: `உங்கள் KCC வரம்பு ${Math.round(L.y1)} ரூபாய். 4 சதவீத வட்டிக்கு ${fmtDate(D.due)} க்குள் செலுத்தவும்.`,
+      4: 'கண் சிமிட்டி அடையாளத்தைச் சரிபார்த்து, வயலின் இருப்பிடத்தைக் குறித்து, கடன் சரிபார்ப்புக்கு அனுமதி அளிக்கவும்.',
+      5: 'இவை விருப்பத்திற்குரியவை. உங்கள் கடன் இவற்றைச் சார்ந்தது அல்ல. பயிர் காப்பீடு வேண்டுமா என்று தேர்வு செய்யவும்.',
+      6: `முக்கிய விவரங்கள். வரம்பு ${Math.round(L.y1)} ரூபாய். வட்டி 7 சதவீதம், சரியான நேரத்தில் செலுத்தினால் 4 சதவீதம். செயலாக்கக் கட்டணம் இல்லை. ${COOLING_OFF_DAYS} நாட்களுக்குள் ரத்து செய்யலாம்.`,
+      7: 'ஆதாருடன் இணைந்த கைபேசிக்கு வரும் OTP மூலம் ஒப்பந்தத்தில் கையொப்பமிடவும்.',
+      8: 'உங்கள் கிசான் கடன் அட்டை செயலில் உள்ளது. 4 சதவீத வட்டிக்கு சரியான நேரத்தில் செலுத்தவும்.',
+    },
+  };
+  const icon = document.getElementById('speaker-icon'), waves = document.getElementById('speaker-waves');
+  icon.classList.add('hidden'); waves.classList.remove('hidden'); waves.classList.add('flex');
+  const done = () => { icon.classList.remove('hidden'); waves.classList.add('hidden'); waves.classList.remove('flex'); };
+  if ('speechSynthesis' in window) {
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(msgs[state.lang][state.step]);
+    u.lang = state.lang === 'hi' ? 'hi-IN' : state.lang === 'ta' ? 'ta-IN' : 'en-IN';
+    u.onend = done; u.onerror = done;
+    window.speechSynthesis.speak(u);
+    setTimeout(done, 15000);
+  } else setTimeout(done, 1800);
+  addLog(`Read-aloud played (step ${state.step}, ${state.lang.toUpperCase()})`);
+}
+
+// ===================== RESET / INIT =====================
+function resetDemo() {
+  const lang = state.lang;
+  state = defaultState(); state.lang = lang;
+  document.getElementById('input-name').value = 'Murugan K';
+  document.getElementById('input-mobile').value = '+91 98401 42819';
+  document.getElementById('input-fid').value = '';
+  document.getElementById('input-otp').value = '';
+  document.getElementById('input-esign-otp').value = '';
+  document.getElementById('input-survey').value = '142/4B';
+  document.getElementById('input-tenant-acres').value = '1.5';
+  ['ekyc-consent', 'lease-doc', 'jlg', 'bureau-consent', 'opt-sat', 'opt-repay', 'opt-aa', 'kfs-read'].forEach(id => document.getElementById(id).checked = false);
+  document.getElementById('liveness-circle').className = 'relative w-24 h-24 rounded-full border-4 border-dashed border-emerald-400 bg-emerald-50 flex flex-col items-center justify-center transition hover:scale-105';
+  document.getElementById('liveness-emoji').textContent = '🙂';
+  document.getElementById('liveness-text').textContent = I18N[lang].tapVerify;
+  document.getElementById('liveness-sub').textContent = I18N[lang].blinkPrompt;
+  goToStep(1);
+  addLog('New farmer application session started');
+}
+
+window.addEventListener('DOMContentLoaded', () => {
+  setView('split');
+  setPortalTab('app');
+  setLang('en');
+  addLog('KisanPulse v2 engine initialised · lender: Kaveri Gramin Bank (demo)');
+  goToStep(1);
+  setInterval(() => { document.getElementById('clock').textContent = new Date().toTimeString().slice(0, 5); }, 30000);
+});
+</script>
+</body>
+</html>
